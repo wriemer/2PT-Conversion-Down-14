@@ -1,0 +1,133 @@
+Final Numbers
+
+- 2PT conversion rates
+  - All clean attempts: 48.7%
+  - Clean (2015-now): 48.9%
+  - 2023-now: 48.9%
+  - Favorite (7+): 56.3%
+  - Underdog (7+): 42.3%
+  - Trailing: 47.3%
+
+
+- XP conversion rates:
+  - 2023-now: 95.9%
+  - Q4(2023-now): 95.5%
+  
+- Overtime win rate:
+  - favorite: 57.4%
+  - favorite(1-3): 54.6%
+  - favorite(3.5-6.5): 59.3%
+  - favorite(7+): 58.8%
+  - favorite(2 possessions): 65.5%*
+     -> low sample size
+  - 14+ unanswered: 55.7%
+
+Rate of demarcation: 
+ - assume 2 possessions scored with td, none by opponent
+ - example w/ 50% 2PT rate, 100% XP rate:
+   - Kick, Kick, OT: 1.0*1.0*0.5 = 50% chance to win
+   - 2PT (make), Kick: 0.5*1.0 = 50% chance to win
+   - 2PT (miss), 2PT (make), OT: 0.5*0.5*0.5 = 12.5% chance to win
+   - 2PT overall: 62.5% chance to win
+ - formula for win percentage: 
+   - Kick (make), Kick (make), OT: P(XP)*P(XP)*P(OT)
+   - Kick (miss), 2PT (make), OT: (1-P(XP))*P(2PT)*P(OT)
+   - 2PT make, kick: P(2PT)*P(XP)
+   - 2PT make, kick (miss), OT: P(2PT)*(1-P(XP))*P(OT)
+   - 2PT miss, 2PT make, OT: (1-P(2PT))*P(2PT)*P(OT)
+   - Kick: P(XP)*P(XP)*P(OT) + (1-P(XP))*P(2PT)*P(OT)
+   - 2PT: P(2PT)*P(XP) + (1-P(2PT))*P(2PT)*P(OT) + P(2PT)*(1-P(XP))*P(OT)
+
+   - P(XP) = 95.9%
+   - P(2PT) = 48.9%
+   - P(OT, 14 unanswered) = 55.7%
+   - P(OT, favorite, 2 poss) = 65.5%
+   - P(OT, underdog, 2 poss) = 34.5%
+   - P(OT, favorite) = 57.4%
+   - P(OT, underdog) = 42.6%
+
+Actual Percentages
+  - Kick: 0.959*0.959*P(OT) + 0.041*0.489*P(OT)
+  - 2PT: 0.489*0.959*P(OT) + 0.511*0.489*P(OT) + 0.489*0.041*P(OT)
+
+  1) 50% Chance in OT:
+    - Kick: 46.9865% chance to win
+    - 2PT: 60.3915% chance to win
+  2) Favorite, 2 poss in OT (65.5% chance to win):
+    - Kick: 61.552315% chance to win
+    - 2PT: 64.575384% chance to win
+
+VERDICT: Go for 2 down 14 IF 35%+ chance of making 2PT, Play for OT if 70%+ chance of winning
+
+Other factors:
+  Already tested (down_8_decision.ipynb "Real-game factors", unless noted):
+  a) Stop rate when down 6 / 7 / 8 -> DROP
+    - got the ball back before the opp scored: 57.6 / 56.7 / 58.1% (no difference)
+  b) 2nd TD rate when down 6 / 7 / 8 -> keep only as a model input
+    - our TD was the next score: 22.9 / 22.9 / 21.2% (no difference)
+  c) Field goals -> DROP (the direct test includes them)
+    - next score is an opp FG 14-15% of the time at all three margins
+  d) 2PT to tie vs take the lead -> DROP
+    - Q4 down 2 (to tie): 50.0% (192), last 2:00: 46.1% (76); Q4 down 1 (to lead): 51.5% (33) -> same within noise
+  e) Opponent's answer after our 2nd TD -> KEEP (see 1)
+    - up 1: opp scores next 40.0%, we win 55.9%
+    - tied: opp scores next 32.4%, we win 42.9%
+    - formula assumes ~100% vs 50%: this is what erases most of the edge
+  f) Short-yardage success as a team's P(2PT) (two_point_analysis.ipynb, section 6) -> DROP
+    - 3 yds or less (77,476 plays) / 2 yds or less (57,008 plays), odds ratio per +10 pts (1 = no link):
+      - same game, earlier plays: 1.00 (0.97-1.03) / 0.98 (0.95-1.01)
+      - offense, season so far: 0.93 (0.85-1.03) / 0.95 (0.86-1.05)
+      - defense allowed, season so far: 0.95 (0.86-1.06) / 0.98 (0.89-1.09)
+    - not a stable skill: odd vs even weeks agree at r = 0.08 / 0.02 (offense), 0.12 / 0.08 (defense)
+    - predicted 2PT chance for every try: 45-54% / 46-53%, always above break-even (~35-40%)
+    - 3 yds doesn't change anything: still no link
+  RESULT, everything together: go +0.1 pts over kick
+  RESULT, direct test (real win rates left down 6/7/8): go -1.0 pts (range -4.5 to +2.5), 1999-now
+    - 2015-now: go -1.2 pts (range -6.4 to +4.7)
+
+  To investigate (in order), with what we know so far:
+  1) Opponent's answer by time left
+    - so far: direct test by time left at the 1st TD (go minus kick):
+      - 15:00-8:01: -4.6 pts (-11.1 to +2.0)
+      - 8:00-4:01: +0.3 pts (-8.6 to +8.3)
+      - 4:00-2:01: +3.0 pts (-5.7 to +12.0)
+      - last 2:00: -0.2 pts (-3.0 to +3.4)
+    - no slice is clearly different from zero yet
+    - next: split the up 1 vs tied result by time left at our 2nd TD and timeouts
+    - goal: a rule like "go late, kick early"
+  2) Matchup / QB
+    - so far (by play type, not by team): QB runs 64.8% (176), other runs 56.4% (353), passes 45.5% (1712)
+      - QB runs include scrambles on called passes, so passing looks worse than it is
+    - so far: 7+ point favorites convert 56.3%, 7+ underdogs 42.3%
+    - next: offense vs defense quality beyond short yardage, QB mobility
+  3) Actual "go for 2 down 14" results (2015-now, Q4 down 8)
+    - so far: got the 2nd TD 9/45 (20.0%) after going vs 37/144 (25.7%) after kicking
+    - so far: won 44.4% (9) after going vs 41.9% (37) after kicking, when the 2nd TD came
+    - so far: won 8.9% (45) after going vs 12.8% (144) after kicking, overall
+    - all ranges overlap; teams chose when to go
+    - next: matched comparison (time left, spread, era), starting from "down 14 with the ball"
+  4) Game state
+    - so far: time left (see 1); stop and 2nd TD rates don't depend on the margin (see a, b)
+    - next: possessions left at the 1st TD, timeouts, opponent offense strength
+    - next: onside kicks and field position (2024 kickoff rule change)
+  5) Strategy options
+    - so far: "kick, then go for 2 to win when down 1" adds ~1 pt over kicking twice (47.3 vs 45.9%, formula)
+    - next: knowing early whether we need a TD or a FG + TD may change how the next drive is called
+  6) Checks on everything above
+    - eras so far: 2PT rate 48.5% (1999-2014) vs 48.9% (2015-now), same
+    - eras so far: XP 93.8% (2015-22) -> 95.9% (2023-now), real improvement
+    - eras so far: OT win rate of the team that tied it: 52.8% (sudden death), 48.8% (FG doesn't end it), 51.7% (both possess, only 29 games)
+    - selection bias so far: teams down 8 in Q4 went for 2 0.4% of the time in 1999-2014, 52.6% in 2024-now
+    - pick the main test before running it (many slices = some look significant by chance)
+
+
+
+H -> 50% chance win in reg
+TH -> 25% * 50% chance in OT, 25% * 50% lose in OT
+TT -> 25% chance lose in reg
+
+50% chance win in reg
+12.5% chance win in OT
+12.5% chance lose in OT
+25% chance lose in reg
+

@@ -1,0 +1,913 @@
+season,season_type,week,game_id,team,opponent,home_away,team_spread,rules,scored_last,unanswered_points,tying_score_points,tying_score_seconds_left,biggest_q4_deficit,received_ot_kick,result,won
+1999,REG,1,1999_01_DAL_WAS,WAS,DAL,home,2.5,sudden death,False,0,7,110.0,0,True,loss,0.0
+1999,REG,1,1999_01_DAL_WAS,DAL,WAS,away,-2.5,sudden death,True,21,7,110.0,21,False,win,1.0
+1999,REG,4,1999_04_BAL_ATL,ATL,BAL,home,2.5,sudden death,False,0,3,618.0,0,True,loss,0.0
+1999,REG,4,1999_04_BAL_ATL,BAL,ATL,away,-2.5,sudden death,True,10,3,618.0,3,False,win,1.0
+1999,REG,8,1999_08_NYG_PHI,PHI,NYG,home,-2.5,sudden death,False,0,7,163.0,0,False,loss,0.0
+1999,REG,8,1999_08_NYG_PHI,NYG,PHI,away,2.5,sudden death,True,14,7,163.0,14,True,win,1.0
+1999,REG,10,1999_10_MIN_CHI,CHI,MIN,home,-6.5,sudden death,True,7,7,62.0,7,False,loss,0.0
+1999,REG,10,1999_10_MIN_CHI,MIN,CHI,away,6.5,sudden death,False,0,7,62.0,0,True,win,1.0
+1999,REG,11,1999_11_CHI_SD,LAC,CHI,home,0.0,sudden death,True,10,3,5.0,10,False,loss,0.0
+1999,REG,11,1999_11_CHI_SD,CHI,LAC,away,-0.0,sudden death,False,0,3,5.0,0,True,win,1.0
+1999,REG,11,1999_11_OAK_DEN,DEN,LV,home,1.5,sudden death,True,3,3,12.0,3,True,win,1.0
+1999,REG,11,1999_11_OAK_DEN,LV,DEN,away,-1.5,sudden death,False,0,3,12.0,0,False,loss,0.0
+1999,REG,12,1999_12_PHI_WAS,WAS,PHI,home,10.0,sudden death,False,0,7,120.0,0,True,win,1.0
+1999,REG,12,1999_12_PHI_WAS,PHI,WAS,away,-10.0,sudden death,True,14,7,120.0,14,False,loss,0.0
+1999,REG,15,1999_15_SEA_DEN,DEN,SEA,home,1.5,sudden death,False,0,3,14.0,0,True,win,1.0
+1999,REG,15,1999_15_SEA_DEN,SEA,DEN,away,-1.5,sudden death,True,10,3,14.0,10,False,loss,0.0
+1999,REG,16,1999_16_BUF_NE,NE,BUF,home,-3.0,sudden death,False,0,7,527.0,0,True,loss,0.0
+1999,REG,16,1999_16_BUF_NE,BUF,NE,away,3.0,sudden death,True,7,7,527.0,7,False,win,1.0
+1999,REG,16,1999_16_WAS_SF,SF,WAS,home,-7.0,sudden death,False,0,7,421.0,0,False,loss,0.0
+1999,REG,16,1999_16_WAS_SF,WAS,SF,away,7.0,sudden death,True,10,7,421.0,10,True,win,1.0
+1999,REG,17,1999_17_OAK_KC,KC,LV,home,5.0,sudden death,False,0,3,50.0,4,False,loss,0.0
+1999,REG,17,1999_17_OAK_KC,LV,KC,away,-5.0,sudden death,True,3,3,50.0,3,True,win,1.0
+2000,REG,2,2000_02_KC_TEN,TEN,KC,home,8.5,sudden death,True,7,7,56.0,7,True,win,1.0
+2000,REG,2,2000_02_KC_TEN,KC,TEN,away,-8.5,sudden death,False,0,7,56.0,0,False,loss,0.0
+2000,REG,5,2000_05_DAL_CAR,CAR,DAL,home,6.5,sudden death,True,3,3,900.0,3,False,loss,0.0
+2000,REG,5,2000_05_DAL_CAR,DAL,CAR,away,-6.5,sudden death,False,0,3,900.0,0,True,win,1.0
+2000,REG,5,2000_05_TB_WAS,WAS,TB,home,1.5,sudden death,False,0,3,5.0,0,True,win,1.0
+2000,REG,5,2000_05_TB_WAS,TB,WAS,away,-1.5,sudden death,True,10,3,5.0,10,False,loss,0.0
+2000,REG,6,2000_06_OAK_SF,SF,LV,home,-4.5,sudden death,True,14,7,525.0,14,False,loss,0.0
+2000,REG,6,2000_06_OAK_SF,LV,SF,away,4.5,sudden death,False,0,7,525.0,0,True,win,1.0
+2000,REG,7,2000_07_SD_BUF,BUF,LAC,home,10.0,sudden death,True,10,3,11.0,10,True,win,1.0
+2000,REG,7,2000_07_SD_BUF,LAC,BUF,away,-10.0,sudden death,False,0,3,11.0,0,False,loss,0.0
+2000,REG,8,2000_08_MIA_NYJ,NYJ,MIA,home,3.0,sudden death,True,7,7,80.0,23,False,win,1.0
+2000,REG,8,2000_08_MIA_NYJ,MIA,NYJ,away,-3.0,sudden death,False,0,7,80.0,0,True,loss,0.0
+2000,REG,9,2000_09_JAX_DAL,DAL,JAX,home,4.0,sudden death,True,10,7,67.0,7,False,loss,0.0
+2000,REG,9,2000_09_JAX_DAL,JAX,DAL,away,-4.0,sudden death,False,0,7,67.0,0,True,win,1.0
+2000,REG,10,2000_10_BUF_NE,NE,BUF,home,2.0,sudden death,False,0,3,8.0,7,True,loss,0.0
+2000,REG,10,2000_10_BUF_NE,BUF,NE,away,-2.0,sudden death,True,3,3,8.0,3,False,win,1.0
+2000,REG,10,2000_10_DAL_PHI,PHI,DAL,home,3.0,sudden death,True,3,3,15.0,10,True,win,1.0
+2000,REG,10,2000_10_DAL_PHI,DAL,PHI,away,-3.0,sudden death,False,0,3,15.0,0,False,loss,0.0
+2000,REG,10,2000_10_MIN_GB,GB,MIN,home,-3.5,sudden death,True,7,7,1117.0,0,True,win,1.0
+2000,REG,10,2000_10_MIN_GB,MIN,GB,away,3.5,sudden death,False,0,7,1117.0,0,False,loss,0.0
+2000,REG,11,2000_11_PHI_PIT,PIT,PHI,home,3.5,sudden death,False,0,3,1.0,0,False,loss,0.0
+2000,REG,11,2000_11_PHI_PIT,PHI,PIT,away,-3.5,sudden death,True,10,3,1.0,10,True,win,1.0
+2000,REG,16,2000_16_NE_BUF,BUF,NE,home,4.5,sudden death,False,0,7,291.0,0,False,loss,0.0
+2000,REG,16,2000_16_NE_BUF,NE,BUF,away,-4.5,sudden death,True,7,7,291.0,7,True,win,1.0
+2000,REG,17,2000_17_TB_GB,GB,TB,home,2.5,sudden death,False,0,3,475.0,0,True,win,1.0
+2000,REG,17,2000_17_TB_GB,TB,GB,away,-2.5,sudden death,True,14,3,475.0,11,False,loss,0.0
+2000,POST,18,2000_18_IND_MIA,MIA,IND,home,-1.5,sudden death,True,7,7,40.0,7,True,win,1.0
+2000,POST,18,2000_18_IND_MIA,IND,MIA,away,1.5,sudden death,False,0,7,40.0,0,False,loss,0.0
+2001,REG,1,2001_01_ATL_SF,SF,ATL,home,3.5,sudden death,True,10,3,11.0,10,True,win,1.0
+2001,REG,1,2001_01_ATL_SF,ATL,SF,away,-3.5,sudden death,False,0,3,11.0,0,False,loss,0.0
+2001,REG,1,2001_01_STL_PHI,PHI,LA,home,-3.0,sudden death,True,14,7,244.0,14,True,loss,0.0
+2001,REG,1,2001_01_STL_PHI,LA,PHI,away,3.0,sudden death,False,0,7,244.0,0,False,win,1.0
+2001,REG,5,2001_05_SD_NE,NE,LAC,home,-3.0,sudden death,True,10,7,40.0,10,False,win,1.0
+2001,REG,5,2001_05_SD_NE,LAC,NE,away,3.0,sudden death,False,0,7,40.0,3,True,loss,0.0
+2001,REG,5,2001_05_SF_ATL,ATL,SF,home,-3.0,sudden death,False,0,7,21.0,1,False,loss,0.0
+2001,REG,5,2001_05_SF_ATL,SF,ATL,away,3.0,sudden death,True,7,7,21.0,7,True,win,1.0
+2001,REG,5,2001_05_TB_TEN,TEN,TB,home,3.0,sudden death,False,0,7,58.0,0,False,win,1.0
+2001,REG,5,2001_05_TB_TEN,TB,TEN,away,-3.0,sudden death,True,14,7,58.0,14,True,loss,0.0
+2001,REG,6,2001_06_CAR_WAS,WAS,CAR,home,-3.5,sudden death,True,14,7,457.0,14,True,win,1.0
+2001,REG,6,2001_06_CAR_WAS,CAR,WAS,away,3.5,sudden death,False,0,7,457.0,0,False,loss,0.0
+2001,REG,7,2001_07_SF_CHI,CHI,SF,home,2.0,sudden death,True,15,8,33.0,15,False,win,1.0
+2001,REG,7,2001_07_SF_CHI,SF,CHI,away,-2.0,sudden death,False,0,8,33.0,0,True,loss,0.0
+2001,REG,8,2001_08_CLE_CHI,CHI,CLE,home,4.5,sudden death,True,14,7,8.0,14,True,win,1.0
+2001,REG,8,2001_08_CLE_CHI,CLE,CHI,away,-4.5,sudden death,False,0,7,8.0,0,False,loss,0.0
+2001,REG,8,2001_08_DAL_NYG,NYG,DAL,home,10.5,sudden death,True,17,7,504.0,10,False,win,1.0
+2001,REG,8,2001_08_DAL_NYG,DAL,NYG,away,-10.5,sudden death,False,0,7,504.0,0,True,loss,0.0
+2001,REG,9,2001_09_PIT_CLE,CLE,PIT,home,-3.0,sudden death,False,0,3,693.0,0,False,loss,0.0
+2001,REG,9,2001_09_PIT_CLE,PIT,CLE,away,3.0,sudden death,True,3,3,693.0,3,True,win,1.0
+2001,REG,10,2001_10_SF_CAR,CAR,SF,home,-7.0,sudden death,False,0,8,6.0,1,False,loss,0.0
+2001,REG,10,2001_10_SF_CAR,SF,CAR,away,7.0,sudden death,True,8,8,6.0,8,True,win,1.0
+2001,REG,12,2001_12_ARI_OAK,LV,ARI,home,13.0,sudden death,True,7,7,15.0,9,True,loss,0.0
+2001,REG,12,2001_12_ARI_OAK,ARI,LV,away,-13.0,sudden death,False,0,7,15.0,1,False,win,1.0
+2001,REG,12,2001_12_SD_SEA,SEA,LAC,home,3.0,sudden death,True,3,3,1103.0,0,True,win,1.0
+2001,REG,12,2001_12_SD_SEA,LAC,SEA,away,-3.0,sudden death,False,0,3,1103.0,0,False,loss,0.0
+2001,REG,12,2001_12_TB_CIN,CIN,TB,home,-5.0,sudden death,True,10,7,15.0,10,False,loss,0.0
+2001,REG,12,2001_12_TB_CIN,TB,CIN,away,5.0,sudden death,False,0,7,15.0,0,True,win,1.0
+2001,REG,14,2001_14_DEN_KC,KC,DEN,home,-2.5,sudden death,False,0,3,79.0,0,False,win,1.0
+2001,REG,14,2001_14_DEN_KC,DEN,KC,away,2.5,sudden death,True,3,3,79.0,3,True,loss,0.0
+2001,REG,14,2001_14_NE_BUF,BUF,NE,home,-4.0,sudden death,False,0,3,170.0,3,True,loss,0.0
+2001,REG,14,2001_14_NE_BUF,NE,BUF,away,4.0,sudden death,True,3,3,170.0,3,False,win,1.0
+2001,REG,16,2001_16_PIT_CIN,CIN,PIT,home,-8.0,sudden death,True,13,6,45.0,13,False,win,1.0
+2001,REG,16,2001_16_PIT_CIN,PIT,CIN,away,8.0,sudden death,False,0,6,45.0,0,True,loss,0.0
+2001,POST,19,2001_19_OAK_NE,NE,LV,home,3.0,sudden death,True,10,3,32.0,10,True,win,1.0
+2001,POST,19,2001_19_OAK_NE,LV,NE,away,-3.0,sudden death,False,0,3,32.0,0,False,loss,0.0
+2002,REG,1,2002_01_ATL_GB,GB,ATL,home,7.0,sudden death,False,0,3,9.0,4,True,win,1.0
+2002,REG,1,2002_01_ATL_GB,ATL,GB,away,-7.0,sudden death,True,3,3,9.0,3,False,loss,0.0
+2002,REG,1,2002_01_NO_TB,TB,NO,home,6.0,sudden death,True,10,3,4.0,10,True,loss,0.0
+2002,REG,1,2002_01_NO_TB,NO,TB,away,-6.0,sudden death,False,0,3,4.0,0,False,win,1.0
+2002,REG,1,2002_01_NYJ_BUF,BUF,NYJ,home,-3.0,sudden death,True,7,7,34.0,7,False,loss,0.0
+2002,REG,1,2002_01_NYJ_BUF,NYJ,BUF,away,3.0,sudden death,False,0,7,34.0,4,True,win,1.0
+2002,REG,2,2002_02_BUF_MIN,MIN,BUF,home,3.5,sudden death,False,0,3,3.0,4,False,loss,0.0
+2002,REG,2,2002_02_BUF_MIN,BUF,MIN,away,-3.5,sudden death,True,3,3,3.0,3,True,win,1.0
+2002,REG,3,2002_03_CLE_TEN,TEN,CLE,home,4.5,sudden death,False,0,7,18.0,0,False,loss,0.0
+2002,REG,3,2002_03_CLE_TEN,CLE,TEN,away,-4.5,sudden death,True,14,7,18.0,14,True,win,1.0
+2002,REG,3,2002_03_KC_NE,NE,KC,home,8.5,sudden death,False,0,7,3.0,0,True,win,1.0
+2002,REG,3,2002_03_KC_NE,KC,NE,away,-8.5,sudden death,True,14,7,3.0,14,False,loss,0.0
+2002,REG,4,2002_04_CHI_BUF,BUF,CHI,home,3.0,sudden death,False,0,7,172.0,0,False,win,1.0
+2002,REG,4,2002_04_CHI_BUF,CHI,BUF,away,-3.0,sudden death,True,7,7,172.0,7,True,loss,0.0
+2002,REG,4,2002_04_CLE_PIT,PIT,CLE,home,6.0,sudden death,True,7,7,125.0,7,True,win,1.0
+2002,REG,4,2002_04_CLE_PIT,CLE,PIT,away,-6.0,sudden death,False,0,7,125.0,0,False,loss,0.0
+2002,REG,7,2002_07_CHI_DET,DET,CHI,home,-3.0,sudden death,True,6,3,5.0,3,True,win,1.0
+2002,REG,7,2002_07_CHI_DET,CHI,DET,away,3.0,sudden death,False,0,3,5.0,0,False,loss,0.0
+2002,REG,7,2002_07_DAL_ARI,ARI,DAL,home,3.5,sudden death,False,0,6,1382.0,0,False,win,1.0
+2002,REG,7,2002_07_DAL_ARI,DAL,ARI,away,-3.5,sudden death,True,6,6,1382.0,0,True,loss,0.0
+2002,REG,7,2002_07_DEN_KC,KC,DEN,home,-3.0,sudden death,False,0,7,24.0,0,False,loss,0.0
+2002,REG,7,2002_07_DEN_KC,DEN,KC,away,3.0,sudden death,True,14,7,24.0,14,True,win,1.0
+2002,REG,7,2002_07_SD_OAK,LV,LAC,home,7.0,sudden death,True,7,7,86.0,7,False,loss,0.0
+2002,REG,7,2002_07_SD_OAK,LAC,LV,away,-7.0,sudden death,False,0,7,86.0,0,True,win,1.0
+2002,REG,9,2002_09_SF_OAK,LV,SF,home,3.0,sudden death,True,7,7,393.0,7,False,loss,0.0
+2002,REG,9,2002_09_SF_OAK,SF,LV,away,-3.0,sudden death,False,0,7,393.0,0,True,win,1.0
+2002,REG,10,2002_10_ATL_PIT,PIT,ATL,home,5.5,sudden death,False,0,7,51.0,0,True,tie,0.5
+2002,REG,10,2002_10_ATL_PIT,ATL,PIT,away,-5.5,sudden death,True,17,7,51.0,17,False,tie,0.5
+2002,REG,11,2002_11_SF_SD,LAC,SF,home,-2.5,sudden death,True,10,7,35.0,10,True,win,1.0
+2002,REG,11,2002_11_SF_SD,SF,LAC,away,2.5,sudden death,False,0,7,35.0,0,False,loss,0.0
+2002,REG,12,2002_12_DET_CHI,CHI,DET,home,5.0,sudden death,True,10,3,5.0,10,True,win,1.0
+2002,REG,12,2002_12_DET_CHI,DET,CHI,away,-5.0,sudden death,False,0,3,5.0,0,False,loss,0.0
+2002,REG,12,2002_12_IND_DEN,DEN,IND,home,6.0,sudden death,False,0,3,8.0,4,False,loss,0.0
+2002,REG,12,2002_12_IND_DEN,IND,DEN,away,-6.0,sudden death,True,3,3,8.0,3,True,win,1.0
+2002,REG,13,2002_13_ATL_MIN,MIN,ATL,home,-3.5,sudden death,True,3,3,14.0,3,True,loss,0.0
+2002,REG,13,2002_13_ATL_MIN,ATL,MIN,away,3.5,sudden death,False,0,3,14.0,0,False,win,1.0
+2002,REG,13,2002_13_DEN_SD,LAC,DEN,home,-3.0,sudden death,False,0,3,102.0,0,False,win,1.0
+2002,REG,13,2002_13_DEN_SD,DEN,LAC,away,3.0,sudden death,True,3,3,102.0,3,True,loss,0.0
+2002,REG,13,2002_13_TEN_NYG,NYG,TEN,home,3.0,sudden death,False,0,8,14.0,0,True,loss,0.0
+2002,REG,13,2002_13_TEN_NYG,TEN,NYG,away,-3.0,sudden death,True,8,8,14.0,12,False,win,1.0
+2002,REG,14,2002_14_DET_ARI,ARI,DET,home,-1.0,sudden death,True,6,3,207.0,3,True,win,1.0
+2002,REG,14,2002_14_DET_ARI,DET,ARI,away,1.0,sudden death,False,0,3,207.0,0,False,loss,0.0
+2002,REG,15,2002_15_SEA_ATL,ATL,SEA,home,9.5,sudden death,True,7,7,21.0,7,True,loss,0.0
+2002,REG,15,2002_15_SEA_ATL,SEA,ATL,away,-9.5,sudden death,False,0,7,21.0,0,False,win,1.0
+2002,REG,17,2002_17_MIA_NE,NE,MIA,home,-2.0,sudden death,True,11,3,74.0,11,True,win,1.0
+2002,REG,17,2002_17_MIA_NE,MIA,NE,away,2.0,sudden death,False,0,3,74.0,0,False,loss,0.0
+2002,REG,17,2002_17_PHI_NYG,NYG,PHI,home,1.0,sudden death,True,7,7,495.0,7,False,win,1.0
+2002,REG,17,2002_17_PHI_NYG,PHI,NYG,away,-1.0,sudden death,False,0,7,495.0,0,True,loss,0.0
+2002,REG,17,2002_17_SEA_SD,LAC,SEA,home,3.0,sudden death,False,0,7,5.0,0,False,loss,0.0
+2002,REG,17,2002_17_SEA_SD,SEA,LAC,away,-3.0,sudden death,True,14,7,5.0,14,True,win,1.0
+2002,POST,19,2002_19_PIT_TEN,TEN,PIT,home,4.5,sudden death,True,3,3,345.0,3,True,win,1.0
+2002,POST,19,2002_19_PIT_TEN,PIT,TEN,away,-4.5,sudden death,False,0,3,345.0,8,False,loss,0.0
+2003,REG,2,2003_02_CAR_TB,TB,CAR,home,9.0,sudden death,True,9,6,5.0,6,False,loss,0.0
+2003,REG,2,2003_02_CAR_TB,CAR,TB,away,-9.0,sudden death,False,0,6,5.0,0,True,win,1.0
+2003,REG,2,2003_02_DAL_NYG,NYG,DAL,home,7.5,sudden death,False,0,3,4.0,15,False,loss,0.0
+2003,REG,2,2003_02_DAL_NYG,DAL,NYG,away,-7.5,sudden death,True,3,3,4.0,3,True,win,1.0
+2003,REG,2,2003_02_SF_STL,LA,SF,home,3.0,sudden death,False,0,7,23.0,3,True,win,1.0
+2003,REG,2,2003_02_SF_STL,SF,LA,away,-3.0,sudden death,True,7,7,23.0,7,False,loss,0.0
+2003,REG,3,2003_03_NYG_WAS,WAS,NYG,home,1.5,sudden death,True,18,3,20.0,11,False,loss,0.0
+2003,REG,3,2003_03_NYG_WAS,NYG,WAS,away,-1.5,sudden death,False,0,3,20.0,0,True,win,1.0
+2003,REG,4,2003_04_SD_OAK,LV,LAC,home,7.0,sudden death,True,14,7,89.0,14,False,win,1.0
+2003,REG,4,2003_04_SD_OAK,LAC,LV,away,-7.0,sudden death,False,0,7,89.0,0,True,loss,0.0
+2003,REG,5,2003_05_CIN_BUF,BUF,CIN,home,7.0,sudden death,True,3,3,31.0,3,False,win,1.0
+2003,REG,5,2003_05_CIN_BUF,CIN,BUF,away,-7.0,sudden death,False,0,3,31.0,7,True,loss,0.0
+2003,REG,5,2003_05_IND_TB,TB,IND,home,4.5,sudden death,False,0,7,38.0,0,True,loss,0.0
+2003,REG,5,2003_05_IND_TB,IND,TB,away,-4.5,sudden death,True,21,7,38.0,21,False,win,1.0
+2003,REG,6,2003_06_CAR_IND,IND,CAR,home,4.0,sudden death,True,7,7,51.0,7,False,loss,0.0
+2003,REG,6,2003_06_CAR_IND,CAR,IND,away,-4.0,sudden death,False,0,7,51.0,0,True,win,1.0
+2003,REG,6,2003_06_KC_GB,GB,KC,home,2.5,sudden death,False,0,3,5.0,0,False,loss,0.0
+2003,REG,6,2003_06_KC_GB,KC,GB,away,-2.5,sudden death,True,3,3,5.0,17,True,win,1.0
+2003,REG,7,2003_07_NE_MIA,MIA,NE,home,6.5,sudden death,False,0,7,1015.0,0,True,loss,0.0
+2003,REG,7,2003_07_NE_MIA,NE,MIA,away,-6.5,sudden death,True,7,7,1015.0,0,False,win,1.0
+2003,REG,8,2003_08_CAR_NO,NO,CAR,home,3.0,sudden death,True,3,3,41.0,3,True,loss,0.0
+2003,REG,8,2003_08_CAR_NO,CAR,NO,away,-3.0,sudden death,False,0,3,41.0,4,False,win,1.0
+2003,REG,8,2003_08_SF_ARI,ARI,SF,home,-7.0,sudden death,False,0,7,483.0,0,True,win,1.0
+2003,REG,8,2003_08_SF_ARI,SF,ARI,away,7.0,sudden death,True,7,7,483.0,7,False,loss,0.0
+2003,REG,9,2003_09_NYG_NYJ,NYJ,NYG,home,-3.5,sudden death,True,14,7,35.0,14,False,loss,0.0
+2003,REG,9,2003_09_NYG_NYJ,NYG,NYJ,away,3.5,sudden death,False,0,7,35.0,0,True,win,1.0
+2003,REG,10,2003_10_NYJ_OAK,LV,NYJ,home,-3.0,sudden death,False,0,8,75.0,0,False,loss,0.0
+2003,REG,10,2003_10_NYJ_OAK,NYJ,LV,away,3.0,sudden death,True,8,8,75.0,11,True,win,1.0
+2003,REG,11,2003_11_ATL_NO,NO,ATL,home,9.0,sudden death,True,17,3,9.0,10,True,win,1.0
+2003,REG,11,2003_11_ATL_NO,ATL,NO,away,-9.0,sudden death,False,0,3,9.0,0,False,loss,0.0
+2003,REG,11,2003_11_BAL_MIA,MIA,BAL,home,5.0,sudden death,False,0,3,469.0,0,True,win,1.0
+2003,REG,11,2003_11_BAL_MIA,BAL,MIA,away,-5.0,sudden death,True,3,3,469.0,3,False,loss,0.0
+2003,REG,12,2003_12_NE_HOU,HOU,NE,home,-5.0,sudden death,False,0,7,40.0,3,True,loss,0.0
+2003,REG,12,2003_12_NE_HOU,NE,HOU,away,5.0,sudden death,True,7,7,40.0,7,False,win,1.0
+2003,REG,12,2003_12_SEA_BAL,BAL,SEA,home,3.0,sudden death,True,17,3,4.0,17,False,win,1.0
+2003,REG,12,2003_12_SEA_BAL,SEA,BAL,away,-3.0,sudden death,False,0,3,4.0,0,True,loss,0.0
+2003,REG,12,2003_12_STL_ARI,ARI,LA,home,-7.0,sudden death,False,0,3,4.0,7,False,loss,0.0
+2003,REG,12,2003_12_STL_ARI,LA,ARI,away,7.0,sudden death,True,3,3,4.0,3,True,win,1.0
+2003,REG,14,2003_14_CAR_ATL,ATL,CAR,home,-1.0,sudden death,True,7,7,503.0,7,False,win,1.0
+2003,REG,14,2003_14_CAR_ATL,CAR,ATL,away,1.0,sudden death,False,0,7,503.0,0,True,loss,0.0
+2003,REG,15,2003_15_CLE_DEN,DEN,CLE,home,11.5,sudden death,True,3,3,11.0,3,False,win,1.0
+2003,REG,15,2003_15_CLE_DEN,CLE,DEN,away,-11.5,sudden death,False,0,3,11.0,7,True,loss,0.0
+2003,REG,16,2003_16_SF_PHI,PHI,SF,home,7.0,sudden death,True,7,7,68.0,7,True,loss,0.0
+2003,REG,16,2003_16_SF_PHI,SF,PHI,away,-7.0,sudden death,False,0,7,68.0,4,False,win,1.0
+2003,REG,17,2003_17_PIT_BAL,BAL,PIT,home,6.0,sudden death,True,3,3,821.0,3,False,win,1.0
+2003,REG,17,2003_17_PIT_BAL,PIT,BAL,away,-6.0,sudden death,False,0,3,821.0,0,True,loss,0.0
+2003,POST,18,2003_18_SEA_GB,GB,SEA,home,7.5,sudden death,False,0,7,55.0,7,False,win,1.0
+2003,POST,18,2003_18_SEA_GB,SEA,GB,away,-7.5,sudden death,True,7,7,55.0,7,True,loss,0.0
+2003,POST,19,2003_19_CAR_STL,LA,CAR,home,7.0,sudden death,True,11,3,3.0,11,False,loss,0.0
+2003,POST,19,2003_19_CAR_STL,CAR,LA,away,-7.0,sudden death,False,0,3,3.0,0,True,win,1.0
+2003,POST,19,2003_19_GB_PHI,PHI,GB,home,4.0,sudden death,True,3,3,10.0,7,True,win,1.0
+2003,POST,19,2003_19_GB_PHI,GB,PHI,away,-4.0,sudden death,False,0,3,10.0,0,False,loss,0.0
+2004,REG,3,2004_03_NO_STL,LA,NO,home,6.0,sudden death,False,0,3,7.0,6,True,loss,0.0
+2004,REG,3,2004_03_NO_STL,NO,LA,away,-6.0,sudden death,True,3,3,7.0,3,False,win,1.0
+2004,REG,5,2004_05_ARI_SF,SF,ARI,home,1.0,sudden death,True,16,8,67.0,16,True,win,1.0
+2004,REG,5,2004_05_ARI_SF,ARI,SF,away,-1.0,sudden death,False,0,8,67.0,0,False,loss,0.0
+2004,REG,5,2004_05_MIN_HOU,HOU,MIN,home,-3.5,sudden death,True,14,7,120.0,14,False,loss,0.0
+2004,REG,5,2004_05_MIN_HOU,MIN,HOU,away,3.5,sudden death,False,0,7,120.0,0,True,win,1.0
+2004,REG,5,2004_05_STL_SEA,SEA,LA,home,8.0,sudden death,False,0,3,13.0,0,False,loss,0.0
+2004,REG,5,2004_05_STL_SEA,LA,SEA,away,-8.0,sudden death,True,17,3,13.0,17,True,win,1.0
+2004,REG,7,2004_07_PHI_CLE,CLE,PHI,home,-7.0,sudden death,True,7,7,36.0,7,False,loss,0.0
+2004,REG,7,2004_07_PHI_CLE,PHI,CLE,away,7.0,sudden death,False,0,7,36.0,3,True,win,1.0
+2004,REG,10,2004_10_BAL_NYJ,NYJ,BAL,home,-1.0,sudden death,True,3,3,8.0,3,True,loss,0.0
+2004,REG,10,2004_10_BAL_NYJ,BAL,NYJ,away,1.0,sudden death,False,0,3,8.0,4,False,win,1.0
+2004,REG,10,2004_10_CHI_TEN,TEN,CHI,home,5.5,sudden death,False,0,3,56.0,7,False,loss,0.0
+2004,REG,10,2004_10_CHI_TEN,CHI,TEN,away,-5.5,sudden death,True,3,3,56.0,3,True,win,1.0
+2004,REG,10,2004_10_DET_JAX,JAX,DET,home,3.5,sudden death,False,0,7,63.0,0,True,win,1.0
+2004,REG,10,2004_10_DET_JAX,DET,JAX,away,-3.5,sudden death,True,17,7,63.0,17,False,loss,0.0
+2004,REG,14,2004_14_SF_ARI,ARI,SF,home,7.0,sudden death,True,25,3,63.0,18,False,loss,0.0
+2004,REG,14,2004_14_SF_ARI,SF,ARI,away,-7.0,sudden death,False,0,3,63.0,0,True,win,1.0
+2004,REG,15,2004_15_CAR_ATL,ATL,CAR,home,3.5,sudden death,True,7,7,104.0,7,False,win,1.0
+2004,REG,15,2004_15_CAR_ATL,CAR,ATL,away,-3.5,sudden death,False,0,7,104.0,14,True,loss,0.0
+2004,REG,16,2004_16_SD_IND,IND,LAC,home,7.0,sudden death,True,15,8,60.0,15,True,win,1.0
+2004,REG,16,2004_16_SD_IND,LAC,IND,away,-7.0,sudden death,False,0,8,60.0,0,False,loss,0.0
+2004,REG,17,2004_17_NYJ_STL,LA,NYJ,home,-3.5,sudden death,False,0,3,6.0,5,True,win,1.0
+2004,REG,17,2004_17_NYJ_STL,NYJ,LA,away,3.5,sudden death,True,3,3,6.0,3,False,loss,0.0
+2004,POST,18,2004_18_NYJ_SD,LAC,NYJ,home,6.5,sudden death,True,10,7,16.0,10,True,loss,0.0
+2004,POST,18,2004_18_NYJ_SD,NYJ,LAC,away,-6.5,sudden death,False,0,7,16.0,0,False,win,1.0
+2004,POST,19,2004_19_NYJ_PIT,PIT,NYJ,home,9.0,sudden death,True,7,7,364.0,7,False,win,1.0
+2004,POST,19,2004_19_NYJ_PIT,NYJ,PIT,away,-9.0,sudden death,False,0,7,364.0,0,True,loss,0.0
+2005,REG,3,2005_03_JAX_NYJ,NYJ,JAX,home,2.5,sudden death,True,6,3,78.0,6,True,loss,0.0
+2005,REG,3,2005_03_JAX_NYJ,JAX,NYJ,away,-2.5,sudden death,False,0,3,78.0,1,False,win,1.0
+2005,REG,4,2005_04_SEA_WAS,WAS,SEA,home,2.0,sudden death,False,0,7,87.0,0,True,win,1.0
+2005,REG,4,2005_04_SEA_WAS,SEA,WAS,away,-2.0,sudden death,True,7,7,87.0,7,False,loss,0.0
+2005,REG,6,2005_06_JAX_PIT,PIT,JAX,home,5.0,sudden death,True,3,3,579.0,3,True,loss,0.0
+2005,REG,6,2005_06_JAX_PIT,JAX,PIT,away,-5.0,sudden death,False,0,3,579.0,0,False,win,1.0
+2005,REG,6,2005_06_NYG_DAL,DAL,NYG,home,3.5,sudden death,False,0,7,25.0,0,True,win,1.0
+2005,REG,6,2005_06_NYG_DAL,NYG,DAL,away,-3.5,sudden death,True,7,7,25.0,7,False,loss,0.0
+2005,REG,8,2005_08_CHI_DET,DET,CHI,home,3.0,sudden death,True,10,3,804.0,3,True,loss,0.0
+2005,REG,8,2005_08_CHI_DET,CHI,DET,away,-3.0,sudden death,False,0,3,804.0,0,False,win,1.0
+2005,REG,11,2005_11_PIT_BAL,BAL,PIT,home,-4.0,sudden death,False,0,7,322.0,0,False,win,1.0
+2005,REG,11,2005_11_PIT_BAL,PIT,BAL,away,4.0,sudden death,True,7,7,322.0,7,True,loss,0.0
+2005,REG,12,2005_12_DEN_DAL,DAL,DEN,home,1.5,sudden death,True,7,7,820.0,7,False,loss,0.0
+2005,REG,12,2005_12_DEN_DAL,DEN,DAL,away,-1.5,sudden death,False,0,7,820.0,0,True,win,1.0
+2005,REG,12,2005_12_NYG_SEA,SEA,NYG,home,5.5,sudden death,False,0,8,123.0,0,True,win,1.0
+2005,REG,12,2005_12_NYG_SEA,NYG,SEA,away,-5.5,sudden death,True,8,8,123.0,8,False,loss,0.0
+2005,REG,12,2005_12_SD_WAS,WAS,LAC,home,-3.0,sudden death,False,0,7,217.0,0,False,loss,0.0
+2005,REG,12,2005_12_SD_WAS,LAC,WAS,away,3.0,sudden death,True,10,7,217.0,10,True,win,1.0
+2005,REG,12,2005_12_STL_HOU,HOU,LA,home,-3.5,sudden death,False,0,3,9.0,0,True,loss,0.0
+2005,REG,12,2005_12_STL_HOU,LA,HOU,away,3.5,sudden death,True,10,3,9.0,14,False,win,1.0
+2005,REG,14,2005_14_DET_GB,GB,DET,home,5.5,sudden death,True,10,3,866.0,3,True,win,1.0
+2005,REG,14,2005_14_DET_GB,DET,GB,away,-5.5,sudden death,False,0,3,866.0,0,False,loss,0.0
+2005,REG,14,2005_14_NYG_PHI,PHI,NYG,home,-3.0,sudden death,True,6,3,116.0,6,True,loss,0.0
+2005,REG,14,2005_14_NYG_PHI,NYG,PHI,away,3.0,sudden death,False,0,3,116.0,0,False,win,1.0
+2005,REG,16,2005_16_ATL_TB,TB,ATL,home,3.0,sudden death,True,7,7,31.0,7,True,win,1.0
+2005,REG,16,2005_16_ATL_TB,ATL,TB,away,-3.0,sudden death,False,0,7,31.0,0,False,loss,0.0
+2005,REG,17,2005_17_HOU_SF,SF,HOU,home,-1.0,sudden death,True,7,7,920.0,0,True,win,1.0
+2005,REG,17,2005_17_HOU_SF,HOU,SF,away,1.0,sudden death,False,0,7,920.0,0,False,loss,0.0
+2006,REG,2,2006_02_CAR_MIN,MIN,CAR,home,2.0,sudden death,True,7,7,476.0,7,False,win,1.0
+2006,REG,2,2006_02_CAR_MIN,CAR,MIN,away,-2.0,sudden death,False,0,7,476.0,0,True,loss,0.0
+2006,REG,2,2006_02_KC_DEN,DEN,KC,home,11.0,sudden death,True,6,3,357.0,3,True,win,1.0
+2006,REG,2,2006_02_KC_DEN,KC,DEN,away,-11.0,sudden death,False,0,3,357.0,0,False,loss,0.0
+2006,REG,2,2006_02_NYG_PHI,PHI,NYG,home,3.0,sudden death,False,0,3,10.0,0,False,loss,0.0
+2006,REG,2,2006_02_NYG_PHI,NYG,PHI,away,-3.0,sudden death,True,17,3,10.0,17,True,win,1.0
+2006,REG,4,2006_04_JAX_WAS,WAS,JAX,home,-2.5,sudden death,False,0,3,11.0,0,True,win,1.0
+2006,REG,4,2006_04_JAX_WAS,JAX,WAS,away,2.5,sudden death,True,3,3,11.0,10,False,loss,0.0
+2006,REG,7,2006_07_PIT_ATL,ATL,PIT,home,-2.5,sudden death,False,0,7,204.0,0,True,win,1.0
+2006,REG,7,2006_07_PIT_ATL,PIT,ATL,away,2.5,sudden death,True,7,7,204.0,7,False,loss,0.0
+2006,REG,13,2006_13_KC_CLE,CLE,KC,home,-4.0,sudden death,True,14,7,40.0,14,False,win,1.0
+2006,REG,13,2006_13_KC_CLE,KC,CLE,away,4.0,sudden death,False,0,7,40.0,0,True,loss,0.0
+2006,REG,14,2006_14_TEN_HOU,HOU,TEN,home,1.0,sudden death,True,3,3,134.0,3,False,loss,0.0
+2006,REG,14,2006_14_TEN_HOU,TEN,HOU,away,-1.0,sudden death,False,0,3,134.0,4,True,win,1.0
+2006,REG,15,2006_15_TB_CHI,CHI,TB,home,13.0,sudden death,False,0,7,234.0,0,False,win,1.0
+2006,REG,15,2006_15_TB_CHI,TB,CHI,away,-13.0,sudden death,True,14,7,234.0,14,True,loss,0.0
+2006,REG,16,2006_16_WAS_STL,LA,WAS,home,1.0,sudden death,False,0,3,206.0,0,True,win,1.0
+2006,REG,16,2006_16_WAS_STL,WAS,LA,away,-1.0,sudden death,True,3,3,206.0,3,False,loss,0.0
+2006,REG,17,2006_17_PIT_CIN,CIN,PIT,home,6.0,sudden death,False,0,3,67.0,4,False,loss,0.0
+2006,REG,17,2006_17_PIT_CIN,PIT,CIN,away,-6.0,sudden death,True,3,3,67.0,3,True,win,1.0
+2006,REG,17,2006_17_SF_DEN,DEN,SF,home,10.5,sudden death,True,7,7,95.0,7,True,loss,0.0
+2006,REG,17,2006_17_SF_DEN,SF,DEN,away,-10.5,sudden death,False,0,7,95.0,0,False,win,1.0
+2006,POST,19,2006_19_SEA_CHI,CHI,SEA,home,3.5,sudden death,True,3,3,268.0,3,False,win,1.0
+2006,POST,19,2006_19_SEA_CHI,SEA,CHI,away,-3.5,sudden death,False,0,3,268.0,0,True,loss,0.0
+2007,REG,1,2007_01_MIA_WAS,WAS,MIA,home,3.0,sudden death,False,0,3,120.0,0,True,win,1.0
+2007,REG,1,2007_01_MIA_WAS,MIA,WAS,away,-3.0,sudden death,True,3,3,120.0,3,False,loss,0.0
+2007,REG,2,2007_02_MIN_DET,DET,MIN,home,3.0,sudden death,False,0,7,1215.0,0,False,win,1.0
+2007,REG,2,2007_02_MIN_DET,MIN,DET,away,-3.0,sudden death,True,10,7,1215.0,0,True,loss,0.0
+2007,REG,2,2007_02_OAK_DEN,DEN,LV,home,10.0,sudden death,True,3,3,142.0,3,True,win,1.0
+2007,REG,2,2007_02_OAK_DEN,LV,DEN,away,-10.0,sudden death,False,0,3,142.0,7,False,loss,0.0
+2007,REG,8,2007_08_GB_DEN,DEN,GB,home,3.0,sudden death,True,6,3,3.0,3,False,loss,0.0
+2007,REG,8,2007_08_GB_DEN,GB,DEN,away,-3.0,sudden death,False,0,3,3.0,0,True,win,1.0
+2007,REG,9,2007_09_SEA_CLE,CLE,SEA,home,1.0,sudden death,False,0,3,2.0,8,False,win,1.0
+2007,REG,9,2007_09_SEA_CLE,SEA,CLE,away,-1.0,sudden death,True,3,3,2.0,3,True,loss,0.0
+2007,REG,9,2007_09_WAS_NYJ,NYJ,WAS,home,-3.5,sudden death,True,3,3,15.0,3,True,loss,0.0
+2007,REG,9,2007_09_WAS_NYJ,WAS,NYJ,away,3.5,sudden death,False,0,3,15.0,5,False,win,1.0
+2007,REG,11,2007_11_CLE_BAL,BAL,CLE,home,-1.0,sudden death,False,0,3,3.0,13,False,loss,0.0
+2007,REG,11,2007_11_CLE_BAL,CLE,BAL,away,1.0,sudden death,True,3,3,3.0,3,True,win,1.0
+2007,REG,11,2007_11_PIT_NYJ,NYJ,PIT,home,-9.5,sudden death,True,3,3,26.0,3,True,win,1.0
+2007,REG,11,2007_11_PIT_NYJ,PIT,NYJ,away,9.5,sudden death,False,0,3,26.0,0,False,loss,0.0
+2007,REG,12,2007_12_DEN_CHI,CHI,DEN,home,1.0,sudden death,True,14,7,32.0,14,True,win,1.0
+2007,REG,12,2007_12_DEN_CHI,DEN,CHI,away,-1.0,sudden death,False,0,7,32.0,0,False,loss,0.0
+2007,REG,12,2007_12_SF_ARI,ARI,SF,home,10.0,sudden death,True,3,3,2.0,3,True,loss,0.0
+2007,REG,12,2007_12_SF_ARI,SF,ARI,away,-10.0,sudden death,False,0,3,2.0,4,False,win,1.0
+2007,REG,14,2007_14_SD_TEN,TEN,LAC,home,-1.0,sudden death,False,0,7,13.0,0,False,loss,0.0
+2007,REG,14,2007_14_SD_TEN,LAC,TEN,away,1.0,sudden death,True,14,7,13.0,14,True,win,1.0
+2007,REG,15,2007_15_BAL_MIA,MIA,BAL,home,-3.0,sudden death,False,0,3,12.0,3,False,win,1.0
+2007,REG,15,2007_15_BAL_MIA,BAL,MIA,away,3.0,sudden death,True,3,3,12.0,3,True,loss,0.0
+2007,REG,16,2007_16_ATL_ARI,ARI,ATL,home,11.0,sudden death,True,3,3,4.0,3,True,win,1.0
+2007,REG,16,2007_16_ATL_ARI,ATL,ARI,away,-11.0,sudden death,False,0,3,4.0,10,False,loss,0.0
+2007,REG,17,2007_17_KC_NYJ,NYJ,KC,home,4.0,sudden death,False,0,7,187.0,0,True,win,1.0
+2007,REG,17,2007_17_KC_NYJ,KC,NYJ,away,-4.0,sudden death,True,7,7,187.0,7,False,loss,0.0
+2007,REG,17,2007_17_MIN_DEN,DEN,MIN,home,-3.0,sudden death,False,0,8,150.0,0,False,win,1.0
+2007,REG,17,2007_17_MIN_DEN,MIN,DEN,away,3.0,sudden death,True,16,8,150.0,16,True,loss,0.0
+2007,POST,20,2007_20_NYG_GB,GB,NYG,home,7.5,sudden death,True,3,3,711.0,3,True,loss,0.0
+2007,POST,20,2007_20_NYG_GB,NYG,GB,away,-7.5,sudden death,False,0,3,711.0,0,False,win,1.0
+2008,REG,2,2008_02_SF_SEA,SEA,SF,home,6.5,sudden death,False,0,3,166.0,7,False,loss,0.0
+2008,REG,2,2008_02_SF_SEA,SF,SEA,away,-6.5,sudden death,True,3,3,166.0,3,True,win,1.0
+2008,REG,3,2008_03_CIN_NYG,NYG,CIN,home,13.0,sudden death,False,0,3,4.0,4,True,win,1.0
+2008,REG,3,2008_03_CIN_NYG,CIN,NYG,away,-13.0,sudden death,True,3,3,4.0,3,False,loss,0.0
+2008,REG,3,2008_03_TB_CHI,CHI,TB,home,3.0,sudden death,False,0,7,10.0,0,False,loss,0.0
+2008,REG,3,2008_03_TB_CHI,TB,CHI,away,-3.0,sudden death,True,10,7,10.0,10,True,win,1.0
+2008,REG,4,2008_04_BAL_PIT,PIT,BAL,home,6.0,sudden death,False,0,7,247.0,0,False,win,1.0
+2008,REG,4,2008_04_BAL_PIT,BAL,PIT,away,-6.0,sudden death,True,7,7,247.0,7,True,loss,0.0
+2008,REG,4,2008_04_HOU_JAX,JAX,HOU,home,6.5,sudden death,False,0,3,6.0,4,True,win,1.0
+2008,REG,4,2008_04_HOU_JAX,HOU,JAX,away,-6.5,sudden death,True,3,3,6.0,3,False,loss,0.0
+2008,REG,6,2008_06_DAL_ARI,ARI,DAL,home,-4.5,sudden death,False,0,3,4.0,0,False,win,1.0
+2008,REG,6,2008_06_DAL_ARI,DAL,ARI,away,4.5,sudden death,True,10,3,4.0,10,True,loss,0.0
+2008,REG,7,2008_07_NYJ_OAK,LV,NYJ,home,-3.0,sudden death,False,0,3,8.0,0,False,win,1.0
+2008,REG,7,2008_07_NYJ_OAK,NYJ,LV,away,3.0,sudden death,True,3,3,8.0,7,True,loss,0.0
+2008,REG,9,2008_09_GB_TEN,TEN,GB,home,3.5,sudden death,False,0,3,335.0,0,True,win,1.0
+2008,REG,9,2008_09_GB_TEN,GB,TEN,away,-3.5,sudden death,True,6,3,335.0,3,False,loss,0.0
+2008,REG,9,2008_09_TB_KC,KC,TB,home,-9.5,sudden death,False,0,8,25.0,0,False,loss,0.0
+2008,REG,9,2008_09_TB_KC,TB,KC,away,9.5,sudden death,True,8,8,25.0,11,True,win,1.0
+2008,REG,11,2008_11_NYJ_NE,NE,NYJ,home,3.0,sudden death,True,7,7,8.0,7,False,loss,0.0
+2008,REG,11,2008_11_NYJ_NE,NYJ,NE,away,-3.0,sudden death,False,0,7,8.0,0,True,win,1.0
+2008,REG,11,2008_11_PHI_CIN,CIN,PHI,home,-9.5,sudden death,False,0,3,322.0,0,False,tie,0.5
+2008,REG,11,2008_11_PHI_CIN,PHI,CIN,away,9.5,sudden death,True,10,3,322.0,3,True,tie,0.5
+2008,REG,15,2008_15_NO_CHI,CHI,NO,home,3.0,sudden death,True,3,3,2.0,3,True,win,1.0
+2008,REG,15,2008_15_NO_CHI,NO,CHI,away,-3.0,sudden death,False,0,3,2.0,7,False,loss,0.0
+2008,REG,15,2008_15_TB_ATL,ATL,TB,home,5.5,sudden death,False,0,3,48.0,0,False,win,1.0
+2008,REG,15,2008_15_TB_ATL,TB,ATL,away,-5.5,sudden death,True,10,3,48.0,3,True,loss,0.0
+2008,REG,16,2008_16_CAR_NYG,NYG,CAR,home,4.0,sudden death,True,8,8,204.0,8,True,win,1.0
+2008,REG,16,2008_16_CAR_NYG,CAR,NYG,away,-4.0,sudden death,False,0,8,204.0,0,False,loss,0.0
+2008,REG,16,2008_16_GB_CHI,CHI,GB,home,4.0,sudden death,True,7,7,196.0,7,True,win,1.0
+2008,REG,16,2008_16_GB_CHI,GB,CHI,away,-4.0,sudden death,False,0,7,196.0,0,False,loss,0.0
+2008,POST,18,2008_18_IND_SD,LAC,IND,home,-1.5,sudden death,True,3,3,33.0,3,True,win,1.0
+2008,POST,18,2008_18_IND_SD,IND,LAC,away,1.5,sudden death,False,0,3,33.0,0,False,loss,0.0
+2009,REG,1,2009_01_TEN_PIT,PIT,TEN,home,6.5,sudden death,True,3,3,180.0,3,True,win,1.0
+2009,REG,1,2009_01_TEN_PIT,TEN,PIT,away,-6.5,sudden death,False,0,3,180.0,0,False,loss,0.0
+2009,REG,4,2009_04_CIN_CLE,CLE,CIN,home,-6.0,sudden death,False,0,6,122.0,0,False,loss,0.0
+2009,REG,4,2009_04_CIN_CLE,CIN,CLE,away,6.0,sudden death,True,6,6,122.0,6,True,win,1.0
+2009,REG,5,2009_05_DAL_KC,KC,DAL,home,-7.0,sudden death,True,7,7,29.0,7,True,loss,0.0
+2009,REG,5,2009_05_DAL_KC,DAL,KC,away,7.0,sudden death,False,0,7,29.0,3,False,win,1.0
+2009,REG,5,2009_05_NE_DEN,DEN,NE,home,-3.0,sudden death,True,10,7,327.0,7,True,win,1.0
+2009,REG,5,2009_05_NE_DEN,NE,DEN,away,3.0,sudden death,False,0,7,327.0,0,False,loss,0.0
+2009,REG,6,2009_06_BUF_NYJ,NYJ,BUF,home,9.5,sudden death,False,0,7,1058.0,0,True,loss,0.0
+2009,REG,6,2009_06_BUF_NYJ,BUF,NYJ,away,-9.5,sudden death,True,10,7,1058.0,0,False,win,1.0
+2009,REG,6,2009_06_STL_JAX,JAX,LA,home,9.5,sudden death,False,0,3,7.0,4,True,win,1.0
+2009,REG,6,2009_06_STL_JAX,LA,JAX,away,-9.5,sudden death,True,3,3,7.0,3,False,loss,0.0
+2009,REG,11,2009_11_ATL_NYG,NYG,ATL,home,7.0,sudden death,False,0,7,35.0,0,True,win,1.0
+2009,REG,11,2009_11_ATL_NYG,ATL,NYG,away,-7.0,sudden death,True,14,7,35.0,14,False,loss,0.0
+2009,REG,11,2009_11_PIT_KC,KC,PIT,home,-10.5,sudden death,True,7,7,298.0,7,False,win,1.0
+2009,REG,11,2009_11_PIT_KC,PIT,KC,away,10.5,sudden death,False,0,7,298.0,0,True,loss,0.0
+2009,REG,12,2009_12_PIT_BAL,BAL,PIT,home,9.0,sudden death,True,3,3,116.0,3,False,win,1.0
+2009,REG,12,2009_12_PIT_BAL,PIT,BAL,away,-9.0,sudden death,False,0,3,116.0,4,True,loss,0.0
+2009,REG,13,2009_13_NO_WAS,WAS,NO,home,-9.0,sudden death,False,0,7,87.0,0,True,loss,0.0
+2009,REG,13,2009_13_NO_WAS,NO,WAS,away,9.0,sudden death,True,10,7,87.0,10,False,win,1.0
+2009,REG,15,2009_15_MIA_TEN,TEN,MIA,home,4.5,sudden death,False,0,8,98.0,0,False,win,1.0
+2009,REG,15,2009_15_MIA_TEN,MIA,TEN,away,-4.5,sudden death,True,18,8,98.0,15,True,loss,0.0
+2009,REG,16,2009_16_MIN_CHI,CHI,MIN,home,-9.0,sudden death,False,0,7,22.0,0,True,win,1.0
+2009,REG,16,2009_16_MIN_CHI,MIN,CHI,away,9.0,sudden death,True,7,7,22.0,10,False,loss,0.0
+2009,REG,16,2009_16_TB_NO,NO,TB,home,14.0,sudden death,False,0,7,161.0,0,False,loss,0.0
+2009,REG,16,2009_16_TB_NO,TB,NO,away,-14.0,sudden death,True,17,7,161.0,14,True,win,1.0
+2009,POST,18,2009_18_GB_ARI,ARI,GB,home,-2.5,sudden death,False,0,7,120.0,0,False,win,1.0
+2009,POST,18,2009_18_GB_ARI,GB,ARI,away,2.5,sudden death,True,7,7,120.0,14,True,loss,0.0
+2009,POST,20,2009_20_MIN_NO,NO,MIN,home,4.0,sudden death,False,0,7,303.0,0,True,win,1.0
+2009,POST,20,2009_20_MIN_NO,MIN,NO,away,-4.0,sudden death,True,7,7,303.0,7,False,loss,0.0
+2010,REG,1,2010_01_ATL_PIT,PIT,ATL,home,-1.0,sudden death,False,0,3,208.0,0,False,win,1.0
+2010,REG,1,2010_01_ATL_PIT,ATL,PIT,away,1.0,sudden death,True,3,3,208.0,3,True,loss,0.0
+2010,REG,2,2010_02_HOU_WAS,WAS,HOU,home,-2.5,sudden death,False,0,7,131.0,0,False,loss,0.0
+2010,REG,2,2010_02_HOU_WAS,HOU,WAS,away,2.5,sudden death,True,17,7,131.0,10,True,win,1.0
+2010,REG,3,2010_03_ATL_NO,NO,ATL,home,3.0,sudden death,True,3,3,9.0,3,False,loss,0.0
+2010,REG,3,2010_03_ATL_NO,ATL,NO,away,-3.0,sudden death,False,0,3,9.0,4,True,win,1.0
+2010,REG,5,2010_05_GB_WAS,WAS,GB,home,-2.5,sudden death,True,10,3,71.0,10,False,win,1.0
+2010,REG,5,2010_05_GB_WAS,GB,WAS,away,2.5,sudden death,False,0,3,71.0,0,True,loss,0.0
+2010,REG,6,2010_06_BAL_NE,NE,BAL,home,3.0,sudden death,True,10,3,114.0,10,False,win,1.0
+2010,REG,6,2010_06_BAL_NE,BAL,NE,away,-3.0,sudden death,False,0,3,114.0,0,True,loss,0.0
+2010,REG,6,2010_06_MIA_GB,GB,MIA,home,3.0,sudden death,True,7,7,16.0,7,False,loss,0.0
+2010,REG,6,2010_06_MIA_GB,MIA,GB,away,-3.0,sudden death,False,0,7,16.0,0,True,win,1.0
+2010,REG,7,2010_07_BUF_BAL,BAL,BUF,home,12.0,sudden death,False,0,3,8.0,0,True,win,1.0
+2010,REG,7,2010_07_BUF_BAL,BUF,BAL,away,-12.0,sudden death,True,10,3,8.0,10,False,loss,0.0
+2010,REG,8,2010_08_BUF_KC,KC,BUF,home,7.0,sudden death,False,0,7,143.0,0,False,win,1.0
+2010,REG,8,2010_08_BUF_KC,BUF,KC,away,-7.0,sudden death,True,7,7,143.0,7,True,loss,0.0
+2010,REG,9,2010_09_ARI_MIN,MIN,ARI,home,7.0,sudden death,True,14,7,34.0,14,False,win,1.0
+2010,REG,9,2010_09_ARI_MIN,ARI,MIN,away,-7.0,sudden death,False,0,7,34.0,0,True,loss,0.0
+2010,REG,9,2010_09_KC_OAK,LV,KC,home,-1.0,sudden death,True,3,3,7.0,3,False,win,1.0
+2010,REG,9,2010_09_KC_OAK,KC,LV,away,1.0,sudden death,False,0,3,7.0,4,True,loss,0.0
+2010,REG,9,2010_09_NYJ_DET,DET,NYJ,home,-5.5,sudden death,False,0,3,4.0,0,False,loss,0.0
+2010,REG,9,2010_09_NYJ_DET,NYJ,DET,away,5.5,sudden death,True,10,3,4.0,10,True,win,1.0
+2010,REG,10,2010_10_NYJ_CLE,CLE,NYJ,home,-3.5,sudden death,True,7,7,48.0,7,False,loss,0.0
+2010,REG,10,2010_10_NYJ_CLE,NYJ,CLE,away,3.5,sudden death,False,0,7,48.0,0,True,win,1.0
+2010,REG,10,2010_10_STL_SF,SF,LA,home,4.5,sudden death,False,0,3,3.0,7,False,win,1.0
+2010,REG,10,2010_10_STL_SF,LA,SF,away,-4.5,sudden death,True,3,3,3.0,3,True,loss,0.0
+2010,REG,11,2010_11_WAS_TEN,TEN,WAS,home,7.0,sudden death,False,0,3,329.0,0,True,loss,0.0
+2010,REG,11,2010_11_WAS_TEN,WAS,TEN,away,-7.0,sudden death,True,3,3,329.0,3,False,win,1.0
+2010,REG,12,2010_12_PIT_BUF,BUF,PIT,home,-6.5,sudden death,True,3,3,7.0,6,True,loss,0.0
+2010,REG,12,2010_12_PIT_BUF,PIT,BUF,away,6.5,sudden death,False,0,3,7.0,0,False,win,1.0
+2010,REG,13,2010_13_DAL_IND,IND,DAL,home,5.5,sudden death,True,7,7,33.0,13,True,loss,0.0
+2010,REG,13,2010_13_DAL_IND,DAL,IND,away,-5.5,sudden death,False,0,7,33.0,1,False,win,1.0
+2010,REG,14,2010_14_BAL_HOU,HOU,BAL,home,-3.0,sudden death,True,21,8,29.0,15,False,loss,0.0
+2010,REG,14,2010_14_BAL_HOU,BAL,HOU,away,3.0,sudden death,False,0,8,29.0,0,True,win,1.0
+2010,REG,15,2010_15_DET_TB,TB,DET,home,3.5,sudden death,False,0,3,2.0,3,False,loss,0.0
+2010,REG,15,2010_15_DET_TB,DET,TB,away,-3.5,sudden death,True,3,3,2.0,3,True,win,1.0
+2010,REG,16,2010_16_WAS_JAX,JAX,WAS,home,7.0,sudden death,True,7,7,171.0,7,True,loss,0.0
+2010,REG,16,2010_16_WAS_JAX,WAS,JAX,away,-7.0,sudden death,False,0,7,171.0,0,False,win,1.0
+2011,REG,2,2011_02_DAL_SF,SF,DAL,home,-3.0,sudden death,False,0,3,4.0,0,True,loss,0.0
+2011,REG,2,2011_02_DAL_SF,DAL,SF,away,3.0,sudden death,True,10,3,4.0,10,False,win,1.0
+2011,REG,3,2011_03_DET_MIN,MIN,DET,home,-3.0,sudden death,True,3,3,76.0,3,False,loss,0.0
+2011,REG,3,2011_03_DET_MIN,DET,MIN,away,3.0,sudden death,False,0,3,76.0,10,True,win,1.0
+2011,REG,7,2011_07_DEN_MIA,MIA,DEN,home,-1.0,sudden death,False,0,8,25.0,0,True,loss,0.0
+2011,REG,7,2011_07_DEN_MIA,DEN,MIA,away,1.0,sudden death,True,15,8,25.0,15,False,win,1.0
+2011,REG,8,2011_08_SD_KC,KC,LAC,home,-3.0,sudden death,False,0,8,439.0,0,False,win,1.0
+2011,REG,8,2011_08_SD_KC,LAC,KC,away,3.0,sudden death,True,8,8,439.0,8,True,loss,0.0
+2011,REG,9,2011_09_STL_ARI,ARI,LA,home,1.0,sudden death,True,7,7,297.0,7,False,win,1.0
+2011,REG,9,2011_09_STL_ARI,LA,ARI,away,-1.0,sudden death,False,0,7,297.0,0,True,loss,0.0
+2011,REG,10,2011_10_NO_ATL,ATL,NO,home,1.0,sudden death,True,10,3,4.0,10,True,loss,0.0
+2011,REG,10,2011_10_NO_ATL,NO,ATL,away,-1.0,sudden death,False,0,3,4.0,0,False,win,1.0
+2011,REG,11,2011_11_DAL_WAS,WAS,DAL,home,-7.0,sudden death,True,7,7,22.0,7,True,loss,0.0
+2011,REG,11,2011_11_DAL_WAS,DAL,WAS,away,7.0,sudden death,False,0,7,22.0,7,False,win,1.0
+2011,REG,12,2011_12_DEN_SD,LAC,DEN,home,4.5,sudden death,False,0,3,98.0,0,False,loss,0.0
+2011,REG,12,2011_12_DEN_SD,DEN,LAC,away,-4.5,sudden death,True,6,3,98.0,3,True,win,1.0
+2011,REG,13,2011_13_DAL_ARI,ARI,DAL,home,-4.0,sudden death,True,7,7,795.0,7,True,win,1.0
+2011,REG,13,2011_13_DAL_ARI,DAL,ARI,away,4.0,sudden death,False,0,7,795.0,0,False,loss,0.0
+2011,REG,14,2011_14_CHI_DEN,DEN,CHI,home,3.5,sudden death,True,10,3,8.0,10,False,win,1.0
+2011,REG,14,2011_14_CHI_DEN,CHI,DEN,away,-3.5,sudden death,False,0,3,8.0,0,True,loss,0.0
+2011,REG,15,2011_15_CLE_ARI,ARI,CLE,home,6.0,sudden death,True,10,3,345.0,10,False,win,1.0
+2011,REG,15,2011_15_CLE_ARI,CLE,ARI,away,-6.0,sudden death,False,0,3,345.0,0,True,loss,0.0
+2011,REG,16,2011_16_OAK_KC,KC,LV,home,3.0,sudden death,True,7,7,64.0,7,False,loss,0.0
+2011,REG,16,2011_16_OAK_KC,LV,KC,away,-3.0,sudden death,False,0,7,64.0,0,True,win,1.0
+2011,REG,17,2011_17_SEA_ARI,ARI,SEA,home,2.5,sudden death,False,0,7,476.0,0,False,win,1.0
+2011,REG,17,2011_17_SEA_ARI,SEA,ARI,away,-2.5,sudden death,True,10,7,476.0,10,True,loss,0.0
+2011,POST,18,2011_18_PIT_DEN,DEN,PIT,home,-7.5,first-drive FG doesn't end it,False,0,7,236.0,0,True,win,1.0
+2011,POST,18,2011_18_PIT_DEN,PIT,DEN,away,7.5,first-drive FG doesn't end it,True,10,7,236.0,10,False,loss,0.0
+2011,POST,20,2011_20_NYG_SF,SF,NYG,home,2.0,first-drive FG doesn't end it,True,3,3,343.0,3,False,loss,0.0
+2011,POST,20,2011_20_NYG_SF,NYG,SF,away,-2.0,first-drive FG doesn't end it,False,0,3,343.0,4,True,win,1.0
+2012,REG,1,2012_01_JAX_MIN,MIN,JAX,home,3.5,first-drive FG doesn't end it,True,3,3,4.0,3,True,win,1.0
+2012,REG,1,2012_01_JAX_MIN,JAX,MIN,away,-3.5,first-drive FG doesn't end it,False,0,3,4.0,5,False,loss,0.0
+2012,REG,3,2012_03_DET_TEN,TEN,DET,home,-3.5,first-drive FG doesn't end it,False,0,7,6.0,7,True,win,1.0
+2012,REG,3,2012_03_DET_TEN,DET,TEN,away,3.5,first-drive FG doesn't end it,True,14,7,6.0,14,False,loss,0.0
+2012,REG,3,2012_03_KC_NO,NO,KC,home,9.0,first-drive FG doesn't end it,False,0,3,8.0,0,False,loss,0.0
+2012,REG,3,2012_03_KC_NO,KC,NO,away,-9.0,first-drive FG doesn't end it,True,18,3,8.0,11,True,win,1.0
+2012,REG,3,2012_03_NYJ_MIA,MIA,NYJ,home,-2.5,first-drive FG doesn't end it,True,3,3,21.0,3,False,loss,0.0
+2012,REG,3,2012_03_NYJ_MIA,NYJ,MIA,away,2.5,first-drive FG doesn't end it,False,0,3,21.0,7,True,win,1.0
+2012,REG,4,2012_04_MIA_ARI,ARI,MIA,home,4.0,first-drive FG doesn't end it,True,7,7,29.0,7,True,win,1.0
+2012,REG,4,2012_04_MIA_ARI,MIA,ARI,away,-4.0,first-drive FG doesn't end it,False,0,7,29.0,1,False,loss,0.0
+2012,REG,6,2012_06_BUF_ARI,ARI,BUF,home,5.0,first-drive FG doesn't end it,True,3,3,74.0,3,False,loss,0.0
+2012,REG,6,2012_06_BUF_ARI,BUF,ARI,away,-5.0,first-drive FG doesn't end it,False,0,3,74.0,0,True,win,1.0
+2012,REG,6,2012_06_DET_PHI,PHI,DET,home,3.5,first-drive FG doesn't end it,False,0,3,5.0,0,True,loss,0.0
+2012,REG,6,2012_06_DET_PHI,DET,PHI,away,-3.5,first-drive FG doesn't end it,True,10,3,5.0,10,False,win,1.0
+2012,REG,7,2012_07_JAX_OAK,LV,JAX,home,6.0,first-drive FG doesn't end it,True,10,7,218.0,10,False,win,1.0
+2012,REG,7,2012_07_JAX_OAK,JAX,LV,away,-6.0,first-drive FG doesn't end it,False,0,7,218.0,0,True,loss,0.0
+2012,REG,7,2012_07_NYJ_NE,NE,NYJ,home,11.0,first-drive FG doesn't end it,True,3,3,5.0,3,True,win,1.0
+2012,REG,7,2012_07_NYJ_NE,NYJ,NE,away,-11.0,first-drive FG doesn't end it,False,0,3,5.0,10,False,loss,0.0
+2012,REG,8,2012_08_IND_TEN,TEN,IND,home,3.5,first-drive FG doesn't end it,False,0,7,208.0,0,False,loss,0.0
+2012,REG,8,2012_08_IND_TEN,IND,TEN,away,-3.5,first-drive FG doesn't end it,True,7,7,208.0,7,True,win,1.0
+2012,REG,10,2012_10_KC_PIT,PIT,KC,home,12.5,first-drive FG doesn't end it,False,0,3,2.0,0,False,win,1.0
+2012,REG,10,2012_10_KC_PIT,KC,PIT,away,-12.5,first-drive FG doesn't end it,True,3,3,2.0,3,True,loss,0.0
+2012,REG,10,2012_10_STL_SF,SF,LA,home,13.5,first-drive FG doesn't end it,True,3,3,5.0,10,False,tie,0.5
+2012,REG,10,2012_10_STL_SF,LA,SF,away,-13.5,first-drive FG doesn't end it,False,0,3,5.0,4,True,tie,0.5
+2012,REG,11,2012_11_CLE_DAL,DAL,CLE,home,7.0,first-drive FG doesn't end it,True,3,3,6.0,10,True,win,1.0
+2012,REG,11,2012_11_CLE_DAL,CLE,DAL,away,-7.0,first-drive FG doesn't end it,False,0,3,6.0,4,False,loss,0.0
+2012,REG,11,2012_11_JAX_HOU,HOU,JAX,home,15.0,first-drive FG doesn't end it,True,14,7,100.0,14,True,win,1.0
+2012,REG,11,2012_11_JAX_HOU,JAX,HOU,away,-15.0,first-drive FG doesn't end it,False,0,7,100.0,0,False,loss,0.0
+2012,REG,11,2012_11_TB_CAR,CAR,TB,home,-1.0,first-drive FG doesn't end it,False,0,8,20.0,0,False,loss,0.0
+2012,REG,11,2012_11_TB_CAR,TB,CAR,away,1.0,first-drive FG doesn't end it,True,11,8,20.0,11,True,win,1.0
+2012,REG,12,2012_12_BAL_SD,LAC,BAL,home,-1.0,first-drive FG doesn't end it,False,0,3,3.0,0,True,loss,0.0
+2012,REG,12,2012_12_BAL_SD,BAL,LAC,away,1.0,first-drive FG doesn't end it,True,10,3,3.0,10,False,win,1.0
+2012,REG,12,2012_12_HOU_DET,DET,HOU,home,-3.5,first-drive FG doesn't end it,False,0,7,118.0,0,True,loss,0.0
+2012,REG,12,2012_12_HOU_DET,HOU,DET,away,3.5,first-drive FG doesn't end it,True,7,7,118.0,7,False,win,1.0
+2012,REG,13,2012_13_SEA_CHI,CHI,SEA,home,3.0,first-drive FG doesn't end it,True,3,3,3.0,3,False,loss,0.0
+2012,REG,13,2012_13_SEA_CHI,SEA,CHI,away,-3.0,first-drive FG doesn't end it,False,0,3,3.0,4,True,win,1.0
+2012,REG,13,2012_13_SF_STL,LA,SF,home,-7.0,first-drive FG doesn't end it,True,3,3,2.0,8,True,win,1.0
+2012,REG,13,2012_13_SF_STL,SF,LA,away,7.0,first-drive FG doesn't end it,False,0,3,2.0,0,False,loss,0.0
+2012,REG,14,2012_14_BAL_WAS,WAS,BAL,home,1.0,first-drive FG doesn't end it,True,8,8,36.0,8,False,win,1.0
+2012,REG,14,2012_14_BAL_WAS,BAL,WAS,away,-1.0,first-drive FG doesn't end it,False,0,8,36.0,0,True,loss,0.0
+2012,REG,15,2012_15_PIT_DAL,DAL,PIT,home,-1.0,first-drive FG doesn't end it,True,7,7,418.0,7,False,win,1.0
+2012,REG,15,2012_15_PIT_DAL,PIT,DAL,away,1.0,first-drive FG doesn't end it,False,0,7,418.0,0,True,loss,0.0
+2012,REG,16,2012_16_NO_DAL,DAL,NO,home,1.0,first-drive FG doesn't end it,True,14,7,21.0,14,True,loss,0.0
+2012,REG,16,2012_16_NO_DAL,NO,DAL,away,-1.0,first-drive FG doesn't end it,False,0,7,21.0,0,False,win,1.0
+2012,POST,19,2012_19_BAL_DEN,DEN,BAL,home,9.5,first-drive FG doesn't end it,False,0,7,41.0,0,False,loss,0.0
+2012,POST,19,2012_19_BAL_DEN,BAL,DEN,away,-9.5,first-drive FG doesn't end it,True,7,7,41.0,7,True,win,1.0
+2013,REG,2,2013_02_TEN_HOU,HOU,TEN,home,7.5,first-drive FG doesn't end it,True,8,8,116.0,8,True,win,1.0
+2013,REG,2,2013_02_TEN_HOU,TEN,HOU,away,-7.5,first-drive FG doesn't end it,False,0,8,116.0,6,False,loss,0.0
+2013,REG,4,2013_04_SEA_HOU,HOU,SEA,home,-1.0,first-drive FG doesn't end it,False,0,7,171.0,0,True,loss,0.0
+2013,REG,4,2013_04_SEA_HOU,SEA,HOU,away,1.0,first-drive FG doesn't end it,True,17,7,171.0,14,False,win,1.0
+2013,REG,6,2013_06_CIN_BUF,BUF,CIN,home,-6.0,first-drive FG doesn't end it,True,14,7,74.0,14,False,loss,0.0
+2013,REG,6,2013_06_CIN_BUF,CIN,BUF,away,6.0,first-drive FG doesn't end it,False,0,7,74.0,0,True,win,1.0
+2013,REG,7,2013_07_NE_NYJ,NYJ,NE,home,-3.5,first-drive FG doesn't end it,False,0,3,19.0,0,False,win,1.0
+2013,REG,7,2013_07_NE_NYJ,NE,NYJ,away,3.5,first-drive FG doesn't end it,True,6,3,19.0,6,True,loss,0.0
+2013,REG,9,2013_09_CIN_MIA,MIA,CIN,home,-3.0,first-drive FG doesn't end it,True,3,3,16.0,3,True,win,1.0
+2013,REG,9,2013_09_CIN_MIA,CIN,MIA,away,3.0,first-drive FG doesn't end it,False,0,3,16.0,7,False,loss,0.0
+2013,REG,9,2013_09_SD_WAS,WAS,LAC,home,1.0,first-drive FG doesn't end it,False,0,3,7.0,0,True,win,1.0
+2013,REG,9,2013_09_SD_WAS,LAC,WAS,away,-1.0,first-drive FG doesn't end it,True,10,3,7.0,10,False,loss,0.0
+2013,REG,9,2013_09_TB_SEA,SEA,TB,home,16.0,first-drive FG doesn't end it,True,17,7,116.0,10,False,win,1.0
+2013,REG,9,2013_09_TB_SEA,TB,SEA,away,-16.0,first-drive FG doesn't end it,False,0,7,116.0,0,True,loss,0.0
+2013,REG,10,2013_10_CIN_BAL,BAL,CIN,home,1.0,first-drive FG doesn't end it,False,0,7,2.0,0,False,win,1.0
+2013,REG,10,2013_10_CIN_BAL,CIN,BAL,away,-1.0,first-drive FG doesn't end it,True,17,7,2.0,14,True,loss,0.0
+2013,REG,11,2013_11_BAL_CHI,CHI,BAL,home,4.0,first-drive FG doesn't end it,False,0,3,7.0,4,False,win,1.0
+2013,REG,11,2013_11_BAL_CHI,BAL,CHI,away,-4.0,first-drive FG doesn't end it,True,3,3,7.0,3,True,loss,0.0
+2013,REG,12,2013_12_DEN_NE,NE,DEN,home,1.0,first-drive FG doesn't end it,False,0,7,190.0,3,False,win,1.0
+2013,REG,12,2013_12_DEN_NE,DEN,NE,away,-1.0,first-drive FG doesn't end it,True,7,7,190.0,7,True,loss,0.0
+2013,REG,12,2013_12_MIN_GB,GB,MIN,home,6.0,first-drive FG doesn't end it,True,16,3,50.0,16,True,tie,0.5
+2013,REG,12,2013_12_MIN_GB,MIN,GB,away,-6.0,first-drive FG doesn't end it,False,0,3,50.0,0,False,tie,0.5
+2013,REG,13,2013_13_ATL_BUF,BUF,ATL,neutral,5.0,first-drive FG doesn't end it,False,0,7,91.0,0,True,loss,0.0
+2013,REG,13,2013_13_ATL_BUF,ATL,BUF,neutral,-5.0,first-drive FG doesn't end it,True,7,7,91.0,7,False,win,1.0
+2013,REG,13,2013_13_CHI_MIN,MIN,CHI,home,2.5,first-drive FG doesn't end it,True,10,3,24.0,10,False,win,1.0
+2013,REG,13,2013_13_CHI_MIN,CHI,MIN,away,-2.5,first-drive FG doesn't end it,False,0,3,24.0,0,True,loss,0.0
+2013,REG,15,2013_15_ARI_TEN,TEN,ARI,home,-3.0,first-drive FG doesn't end it,True,17,7,14.0,17,True,loss,0.0
+2013,REG,15,2013_15_ARI_TEN,ARI,TEN,away,3.0,first-drive FG doesn't end it,False,0,7,14.0,0,False,win,1.0
+2013,REG,16,2013_16_NYG_DET,DET,NYG,home,9.5,first-drive FG doesn't end it,False,0,7,306.0,1,False,loss,0.0
+2013,REG,16,2013_16_NYG_DET,NYG,DET,away,-9.5,first-drive FG doesn't end it,True,7,7,306.0,7,True,win,1.0
+2013,REG,17,2013_17_KC_SD,LAC,KC,home,15.5,first-drive FG doesn't end it,True,10,3,204.0,10,True,win,1.0
+2013,REG,17,2013_17_KC_SD,KC,LAC,away,-15.5,first-drive FG doesn't end it,False,0,3,204.0,0,False,loss,0.0
+2014,REG,1,2014_01_BUF_CHI,CHI,BUF,home,7.0,first-drive FG doesn't end it,True,3,3,35.0,3,True,loss,0.0
+2014,REG,1,2014_01_BUF_CHI,BUF,CHI,away,-7.0,first-drive FG doesn't end it,False,0,3,35.0,0,False,win,1.0
+2014,REG,1,2014_01_NO_ATL,ATL,NO,home,-3.0,first-drive FG doesn't end it,True,3,3,4.0,3,False,win,1.0
+2014,REG,1,2014_01_NO_ATL,NO,ATL,away,3.0,first-drive FG doesn't end it,False,0,3,4.0,4,True,loss,0.0
+2014,REG,3,2014_03_DEN_SEA,SEA,DEN,home,4.0,first-drive FG doesn't end it,False,0,8,24.0,0,True,win,1.0
+2014,REG,3,2014_03_DEN_SEA,DEN,SEA,away,-4.0,first-drive FG doesn't end it,True,8,8,24.0,14,False,loss,0.0
+2014,REG,5,2014_05_HOU_DAL,DAL,HOU,home,5.0,first-drive FG doesn't end it,False,0,7,45.0,0,False,win,1.0
+2014,REG,5,2014_05_HOU_DAL,HOU,DAL,away,-5.0,first-drive FG doesn't end it,True,10,7,45.0,10,True,loss,0.0
+2014,REG,5,2014_05_TB_NO,NO,TB,home,11.0,first-drive FG doesn't end it,True,11,3,155.0,11,True,win,1.0
+2014,REG,5,2014_05_TB_NO,TB,NO,away,-11.0,first-drive FG doesn't end it,False,0,3,155.0,0,False,loss,0.0
+2014,REG,6,2014_06_CAR_CIN,CIN,CAR,home,7.0,first-drive FG doesn't end it,False,0,3,5.0,7,True,tie,0.5
+2014,REG,6,2014_06_CAR_CIN,CAR,CIN,away,-7.0,first-drive FG doesn't end it,True,3,3,5.0,3,False,tie,0.5
+2014,REG,8,2014_08_MIN_TB,TB,MIN,home,1.0,first-drive FG doesn't end it,False,0,3,4.0,10,True,loss,0.0
+2014,REG,8,2014_08_MIN_TB,MIN,TB,away,-1.0,first-drive FG doesn't end it,True,3,3,4.0,3,False,win,1.0
+2014,REG,8,2014_08_WAS_DAL,DAL,WAS,home,9.5,first-drive FG doesn't end it,True,7,7,576.0,7,False,loss,0.0
+2014,REG,8,2014_08_WAS_DAL,WAS,DAL,away,-9.5,first-drive FG doesn't end it,False,0,7,576.0,0,True,win,1.0
+2014,REG,10,2014_10_SF_NO,NO,SF,home,6.0,first-drive FG doesn't end it,False,0,3,49.0,4,True,loss,0.0
+2014,REG,10,2014_10_SF_NO,SF,NO,away,-6.0,first-drive FG doesn't end it,True,3,3,49.0,3,False,win,1.0
+2014,REG,14,2014_14_NYJ_MIN,MIN,NYJ,home,4.5,first-drive FG doesn't end it,False,0,3,28.0,0,False,win,1.0
+2014,REG,14,2014_14_NYJ_MIN,NYJ,MIN,away,-4.5,first-drive FG doesn't end it,True,3,3,28.0,3,True,loss,0.0
+2014,REG,16,2014_16_SD_SF,SF,LAC,home,2.0,first-drive FG doesn't end it,False,0,7,32.0,0,True,loss,0.0
+2014,REG,16,2014_16_SD_SF,LAC,SF,away,-2.0,first-drive FG doesn't end it,True,14,7,32.0,14,False,win,1.0
+2014,POST,20,2014_20_GB_SEA,SEA,GB,home,8.5,first-drive FG doesn't end it,False,0,3,19.0,12,True,win,1.0
+2014,POST,20,2014_20_GB_SEA,GB,SEA,away,-8.5,first-drive FG doesn't end it,True,3,3,19.0,3,False,loss,0.0
+2015,REG,1,2015_01_SEA_STL,LA,SEA,home,-3.5,first-drive FG doesn't end it,True,7,7,59.0,7,True,win,1.0
+2015,REG,1,2015_01_SEA_STL,SEA,LA,away,3.5,first-drive FG doesn't end it,False,0,7,59.0,11,False,loss,0.0
+2015,REG,4,2015_04_BAL_PIT,PIT,BAL,home,-3.0,first-drive FG doesn't end it,False,0,3,7.0,0,True,loss,0.0
+2015,REG,4,2015_04_BAL_PIT,BAL,PIT,away,3.0,first-drive FG doesn't end it,True,13,3,7.0,6,False,win,1.0
+2015,REG,4,2015_04_DAL_NO,NO,DAL,home,3.0,first-drive FG doesn't end it,False,0,7,116.0,0,True,win,1.0
+2015,REG,4,2015_04_DAL_NO,DAL,NO,away,-3.0,first-drive FG doesn't end it,True,7,7,116.0,7,False,loss,0.0
+2015,REG,4,2015_04_JAX_IND,IND,JAX,home,4.0,first-drive FG doesn't end it,True,3,3,752.0,3,False,win,1.0
+2015,REG,4,2015_04_JAX_IND,JAX,IND,away,-4.0,first-drive FG doesn't end it,False,0,3,752.0,0,True,loss,0.0
+2015,REG,5,2015_05_CLE_BAL,BAL,CLE,home,6.0,first-drive FG doesn't end it,True,3,3,29.0,3,True,loss,0.0
+2015,REG,5,2015_05_CLE_BAL,CLE,BAL,away,-6.0,first-drive FG doesn't end it,False,0,3,29.0,5,False,win,1.0
+2015,REG,5,2015_05_SEA_CIN,CIN,SEA,home,3.0,first-drive FG doesn't end it,True,17,3,3.0,17,False,win,1.0
+2015,REG,5,2015_05_SEA_CIN,SEA,CIN,away,-3.0,first-drive FG doesn't end it,False,0,3,3.0,0,True,loss,0.0
+2015,REG,5,2015_05_WAS_ATL,ATL,WAS,home,7.5,first-drive FG doesn't end it,False,0,3,5.0,4,False,win,1.0
+2015,REG,5,2015_05_WAS_ATL,WAS,ATL,away,-7.5,first-drive FG doesn't end it,True,3,3,5.0,5,True,loss,0.0
+2015,REG,6,2015_06_CHI_DET,DET,CHI,home,3.5,first-drive FG doesn't end it,False,0,3,4.0,7,True,win,1.0
+2015,REG,6,2015_06_CHI_DET,CHI,DET,away,-3.5,first-drive FG doesn't end it,True,3,3,4.0,8,False,loss,0.0
+2015,REG,6,2015_06_DEN_CLE,CLE,DEN,home,-3.5,first-drive FG doesn't end it,True,3,3,92.0,9,False,loss,0.0
+2015,REG,6,2015_06_DEN_CLE,DEN,CLE,away,3.5,first-drive FG doesn't end it,False,0,3,92.0,4,True,win,1.0
+2015,REG,8,2015_08_IND_CAR,CAR,IND,home,5.0,first-drive FG doesn't end it,False,0,3,2.0,0,False,win,1.0
+2015,REG,8,2015_08_IND_CAR,IND,CAR,away,-5.0,first-drive FG doesn't end it,True,17,3,2.0,17,True,loss,0.0
+2015,REG,8,2015_08_TB_ATL,ATL,TB,home,8.0,first-drive FG doesn't end it,True,17,7,23.0,10,False,loss,0.0
+2015,REG,8,2015_08_TB_ATL,TB,ATL,away,-8.0,first-drive FG doesn't end it,False,0,7,23.0,0,True,win,1.0
+2015,REG,9,2015_09_PHI_DAL,DAL,PHI,home,-3.0,first-drive FG doesn't end it,True,3,3,7.0,7,False,loss,0.0
+2015,REG,9,2015_09_PHI_DAL,PHI,DAL,away,3.0,first-drive FG doesn't end it,False,0,3,7.0,0,True,win,1.0
+2015,REG,9,2015_09_STL_MIN,MIN,LA,home,2.0,first-drive FG doesn't end it,False,0,3,17.0,0,False,win,1.0
+2015,REG,9,2015_09_STL_MIN,LA,MIN,away,-2.0,first-drive FG doesn't end it,True,3,3,17.0,3,True,loss,0.0
+2015,REG,9,2015_09_TEN_NO,NO,TEN,home,7.0,first-drive FG doesn't end it,False,0,8,431.0,0,False,loss,0.0
+2015,REG,9,2015_09_TEN_NO,TEN,NO,away,-7.0,first-drive FG doesn't end it,True,8,8,431.0,8,True,win,1.0
+2015,REG,12,2015_12_NE_DEN,DEN,NE,home,-2.5,first-drive FG doesn't end it,False,0,3,4.0,14,False,win,1.0
+2015,REG,12,2015_12_NE_DEN,NE,DEN,away,2.5,first-drive FG doesn't end it,True,3,3,4.0,3,True,loss,0.0
+2015,REG,13,2015_13_NYJ_NYG,NYG,NYJ,home,-2.0,first-drive FG doesn't end it,False,0,7,32.0,0,False,loss,0.0
+2015,REG,13,2015_13_NYJ_NYG,NYJ,NYG,away,2.0,first-drive FG doesn't end it,True,10,7,32.0,10,True,win,1.0
+2015,REG,13,2015_13_SF_CHI,CHI,SF,home,6.0,first-drive FG doesn't end it,False,0,7,112.0,0,False,loss,0.0
+2015,REG,13,2015_13_SF_CHI,SF,CHI,away,-6.0,first-drive FG doesn't end it,True,7,7,112.0,7,True,win,1.0
+2015,REG,16,2015_16_CIN_DEN,DEN,CIN,home,3.5,first-drive FG doesn't end it,False,0,3,411.0,4,True,win,1.0
+2015,REG,16,2015_16_CIN_DEN,CIN,DEN,away,-3.5,first-drive FG doesn't end it,True,3,3,411.0,3,False,loss,0.0
+2015,REG,16,2015_16_NE_NYJ,NYJ,NE,home,-2.5,first-drive FG doesn't end it,False,0,7,120.0,0,True,win,1.0
+2015,REG,16,2015_16_NE_NYJ,NE,NYJ,away,2.5,first-drive FG doesn't end it,True,7,7,120.0,7,False,loss,0.0
+2015,REG,16,2015_16_SD_OAK,LV,LAC,home,4.0,first-drive FG doesn't end it,False,0,3,60.0,5,True,win,1.0
+2015,REG,16,2015_16_SD_OAK,LAC,LV,away,-4.0,first-drive FG doesn't end it,True,3,3,60.0,3,False,loss,0.0
+2015,REG,17,2015_17_STL_SF,SF,LA,home,-3.0,first-drive FG doesn't end it,True,6,3,273.0,3,True,win,1.0
+2015,REG,17,2015_17_STL_SF,LA,SF,away,3.0,first-drive FG doesn't end it,False,0,3,273.0,0,False,loss,0.0
+2015,POST,19,2015_19_GB_ARI,ARI,GB,home,7.0,first-drive FG doesn't end it,False,0,7,5.0,3,True,win,1.0
+2015,POST,19,2015_19_GB_ARI,GB,ARI,away,-7.0,first-drive FG doesn't end it,True,7,7,5.0,7,False,loss,0.0
+2016,REG,1,2016_01_SD_KC,KC,LAC,home,6.5,first-drive FG doesn't end it,True,17,7,71.0,17,True,win,1.0
+2016,REG,1,2016_01_SD_KC,LAC,KC,away,-6.5,first-drive FG doesn't end it,False,0,7,71.0,0,False,loss,0.0
+2016,REG,3,2016_03_CLE_MIA,MIA,CLE,home,10.0,first-drive FG doesn't end it,False,0,3,198.0,0,True,win,1.0
+2016,REG,3,2016_03_CLE_MIA,CLE,MIA,away,-10.0,first-drive FG doesn't end it,True,11,3,198.0,11,False,loss,0.0
+2016,REG,6,2016_06_IND_HOU,HOU,IND,home,3.0,first-drive FG doesn't end it,True,14,7,54.0,14,False,win,1.0
+2016,REG,6,2016_06_IND_HOU,IND,HOU,away,-3.0,first-drive FG doesn't end it,False,0,7,54.0,0,True,loss,0.0
+2016,REG,7,2016_07_SD_ATL,ATL,LAC,home,4.5,first-drive FG doesn't end it,False,0,3,22.0,0,True,loss,0.0
+2016,REG,7,2016_07_SD_ATL,LAC,ATL,away,-4.5,first-drive FG doesn't end it,True,10,3,22.0,10,False,win,1.0
+2016,REG,7,2016_07_SEA_ARI,ARI,SEA,home,2.5,first-drive FG doesn't end it,False,0,3,245.0,0,True,tie,0.5
+2016,REG,7,2016_07_SEA_ARI,SEA,ARI,away,-2.5,first-drive FG doesn't end it,True,3,3,245.0,3,False,tie,0.5
+2016,REG,8,2016_08_OAK_TB,TB,LV,home,1.0,first-drive FG doesn't end it,False,0,7,103.0,7,False,loss,0.0
+2016,REG,8,2016_08_OAK_TB,LV,TB,away,-1.0,first-drive FG doesn't end it,True,7,7,103.0,7,True,win,1.0
+2016,REG,8,2016_08_PHI_DAL,DAL,PHI,home,5.0,first-drive FG doesn't end it,True,10,7,191.0,10,True,win,1.0
+2016,REG,8,2016_08_PHI_DAL,PHI,DAL,away,-5.0,first-drive FG doesn't end it,False,0,7,191.0,0,False,loss,0.0
+2016,REG,8,2016_08_WAS_CIN,CIN,WAS,neutral,3.0,first-drive FG doesn't end it,False,0,3,71.0,4,False,tie,0.5
+2016,REG,8,2016_08_WAS_CIN,WAS,CIN,neutral,-3.0,first-drive FG doesn't end it,True,3,3,71.0,3,True,tie,0.5
+2016,REG,9,2016_09_DET_MIN,MIN,DET,home,4.0,first-drive FG doesn't end it,False,0,3,2.0,4,False,loss,0.0
+2016,REG,9,2016_09_DET_MIN,DET,MIN,away,-4.0,first-drive FG doesn't end it,True,3,3,2.0,3,True,win,1.0
+2016,REG,12,2016_12_KC_DEN,DEN,KC,home,3.5,first-drive FG doesn't end it,False,0,8,15.0,6,True,loss,0.0
+2016,REG,12,2016_12_KC_DEN,KC,DEN,away,-3.5,first-drive FG doesn't end it,True,8,8,15.0,8,False,win,1.0
+2016,REG,14,2016_14_NYJ_SF,SF,NYJ,home,3.0,first-drive FG doesn't end it,False,0,3,43.0,0,True,loss,0.0
+2016,REG,14,2016_14_NYJ_SF,NYJ,SF,away,-3.0,first-drive FG doesn't end it,True,14,3,43.0,11,False,win,1.0
+2016,REG,16,2016_16_MIA_BUF,BUF,MIA,home,4.5,first-drive FG doesn't end it,False,0,3,10.0,7,True,loss,0.0
+2016,REG,16,2016_16_MIA_BUF,MIA,BUF,away,-4.5,first-drive FG doesn't end it,True,3,3,10.0,3,False,win,1.0
+2016,REG,17,2016_17_CLE_PIT,PIT,CLE,home,3.5,first-drive FG doesn't end it,False,0,7,213.0,7,False,win,1.0
+2016,REG,17,2016_17_CLE_PIT,CLE,PIT,away,-3.5,first-drive FG doesn't end it,True,7,7,213.0,7,True,loss,0.0
+2016,POST,21,2016_21_NE_ATL,ATL,NE,neutral,-3.0,first-drive FG doesn't end it,False,0,8,60.0,0,False,loss,0.0
+2016,POST,21,2016_21_NE_ATL,NE,ATL,neutral,3.0,first-drive FG doesn't end it,True,25,8,60.0,19,True,win,1.0
+2017,REG,2,2017_02_ARI_IND,IND,ARI,home,-7.0,first-drive FG doesn't end it,False,0,3,208.0,0,True,loss,0.0
+2017,REG,2,2017_02_ARI_IND,ARI,IND,away,7.0,first-drive FG doesn't end it,True,10,3,208.0,10,False,win,1.0
+2017,REG,3,2017_03_CIN_GB,GB,CIN,home,7.0,first-drive FG doesn't end it,True,7,7,21.0,7,False,win,1.0
+2017,REG,3,2017_03_CIN_GB,CIN,GB,away,-7.0,first-drive FG doesn't end it,False,0,7,21.0,0,True,loss,0.0
+2017,REG,3,2017_03_PIT_CHI,CHI,PIT,home,-7.0,first-drive FG doesn't end it,False,0,3,487.0,0,True,win,1.0
+2017,REG,3,2017_03_PIT_CHI,PIT,CHI,away,7.0,first-drive FG doesn't end it,True,10,3,487.0,3,False,loss,0.0
+2017,REG,4,2017_04_JAX_NYJ,NYJ,JAX,home,-4.0,first-drive FG doesn't end it,False,0,3,49.0,0,False,win,1.0
+2017,REG,4,2017_04_JAX_NYJ,JAX,NYJ,away,4.0,first-drive FG doesn't end it,True,10,3,49.0,10,True,loss,0.0
+2017,REG,4,2017_04_SF_ARI,ARI,SF,home,6.5,first-drive FG doesn't end it,True,3,3,466.0,3,False,win,1.0
+2017,REG,4,2017_04_SF_ARI,SF,ARI,away,-6.5,first-drive FG doesn't end it,False,0,3,466.0,0,True,loss,0.0
+2017,REG,5,2017_05_SF_IND,IND,SF,home,-1.0,first-drive FG doesn't end it,False,0,7,24.0,0,True,win,1.0
+2017,REG,5,2017_05_SF_IND,SF,IND,away,1.0,first-drive FG doesn't end it,True,14,7,24.0,14,False,loss,0.0
+2017,REG,6,2017_06_CHI_BAL,BAL,CHI,home,5.5,first-drive FG doesn't end it,True,11,8,115.0,11,False,loss,0.0
+2017,REG,6,2017_06_CHI_BAL,CHI,BAL,away,-5.5,first-drive FG doesn't end it,False,0,8,115.0,0,True,win,1.0
+2017,REG,7,2017_07_TEN_CLE,CLE,TEN,home,-5.5,first-drive FG doesn't end it,True,3,3,51.0,3,True,loss,0.0
+2017,REG,7,2017_07_TEN_CLE,TEN,CLE,away,5.5,first-drive FG doesn't end it,False,0,3,51.0,0,False,win,1.0
+2017,REG,10,2017_10_LAC_JAX,JAX,LAC,home,5.0,first-drive FG doesn't end it,True,3,3,7.0,3,True,win,1.0
+2017,REG,10,2017_10_LAC_JAX,LAC,JAX,away,-5.0,first-drive FG doesn't end it,False,0,3,7.0,0,False,loss,0.0
+2017,REG,11,2017_11_KC_NYG,NYG,KC,home,-10.0,first-drive FG doesn't end it,False,0,3,5.0,0,False,win,1.0
+2017,REG,11,2017_11_KC_NYG,KC,NYG,away,10.0,first-drive FG doesn't end it,True,3,3,5.0,3,True,loss,0.0
+2017,REG,11,2017_11_WAS_NO,NO,WAS,home,9.5,first-drive FG doesn't end it,True,15,8,71.0,15,False,win,1.0
+2017,REG,11,2017_11_WAS_NO,WAS,NO,away,-9.5,first-drive FG doesn't end it,False,0,8,71.0,0,True,loss,0.0
+2017,REG,13,2017_13_TB_GB,GB,TB,home,3.0,first-drive FG doesn't end it,True,3,3,123.0,3,True,win,1.0
+2017,REG,13,2017_13_TB_GB,TB,GB,away,-3.0,first-drive FG doesn't end it,False,0,3,123.0,7,False,loss,0.0
+2017,REG,14,2017_14_GB_CLE,CLE,GB,home,-2.5,first-drive FG doesn't end it,False,0,7,17.0,0,True,loss,0.0
+2017,REG,14,2017_14_GB_CLE,GB,CLE,away,2.5,first-drive FG doesn't end it,True,14,7,17.0,14,False,win,1.0
+2017,REG,14,2017_14_IND_BUF,BUF,IND,home,3.5,first-drive FG doesn't end it,False,0,7,80.0,0,True,win,1.0
+2017,REG,14,2017_14_IND_BUF,IND,BUF,away,-3.5,first-drive FG doesn't end it,True,7,7,80.0,7,False,loss,0.0
+2018,REG,1,2018_01_PIT_CLE,CLE,PIT,home,-3.5,first-drive FG doesn't end it,True,14,7,123.0,14,True,tie,0.5
+2018,REG,1,2018_01_PIT_CLE,PIT,CLE,away,3.5,first-drive FG doesn't end it,False,0,7,123.0,0,False,tie,0.5
+2018,REG,2,2018_02_MIN_GB,GB,MIN,home,-2.0,first-drive FG doesn't end it,False,0,8,36.0,0,False,tie,0.5
+2018,REG,2,2018_02_MIN_GB,MIN,GB,away,2.0,first-drive FG doesn't end it,True,8,8,36.0,13,True,tie,0.5
+2018,REG,3,2018_03_NO_ATL,ATL,NO,home,1.5,first-drive FG doesn't end it,False,0,7,84.0,2,False,loss,0.0
+2018,REG,3,2018_03_NO_ATL,NO,ATL,away,-1.5,first-drive FG doesn't end it,True,7,7,84.0,7,True,win,1.0
+2018,REG,4,2018_04_CLE_OAK,LV,CLE,home,2.5,first-drive FG doesn't end it,True,8,8,34.0,8,True,win,1.0
+2018,REG,4,2018_04_CLE_OAK,CLE,LV,away,-2.5,first-drive FG doesn't end it,False,0,8,34.0,6,False,loss,0.0
+2018,REG,4,2018_04_HOU_IND,IND,HOU,home,-1.0,first-drive FG doesn't end it,True,8,8,51.0,11,True,loss,0.0
+2018,REG,4,2018_04_HOU_IND,HOU,IND,away,1.0,first-drive FG doesn't end it,False,0,8,51.0,0,False,win,1.0
+2018,REG,4,2018_04_PHI_TEN,TEN,PHI,home,-3.0,first-drive FG doesn't end it,False,0,3,21.0,7,False,win,1.0
+2018,REG,4,2018_04_PHI_TEN,PHI,TEN,away,3.0,first-drive FG doesn't end it,True,3,3,21.0,3,True,loss,0.0
+2018,REG,5,2018_05_BAL_CLE,CLE,BAL,home,-3.0,first-drive FG doesn't end it,False,0,3,56.0,0,True,win,1.0
+2018,REG,5,2018_05_BAL_CLE,BAL,CLE,away,3.0,first-drive FG doesn't end it,True,6,3,56.0,3,False,loss,0.0
+2018,REG,5,2018_05_DAL_HOU,HOU,DAL,home,3.5,first-drive FG doesn't end it,False,0,3,343.0,0,False,win,1.0
+2018,REG,5,2018_05_DAL_HOU,DAL,HOU,away,-3.5,first-drive FG doesn't end it,True,3,3,343.0,3,True,loss,0.0
+2018,REG,6,2018_06_CHI_MIA,MIA,CHI,home,-7.5,first-drive FG doesn't end it,True,7,7,197.0,8,True,win,1.0
+2018,REG,6,2018_06_CHI_MIA,CHI,MIA,away,7.5,first-drive FG doesn't end it,False,0,7,197.0,0,False,loss,0.0
+2018,REG,7,2018_07_CLE_TB,TB,CLE,home,3.5,first-drive FG doesn't end it,False,0,7,156.0,0,False,win,1.0
+2018,REG,7,2018_07_CLE_TB,CLE,TB,away,-3.5,first-drive FG doesn't end it,True,14,7,156.0,14,True,loss,0.0
+2018,REG,13,2018_13_CHI_NYG,NYG,CHI,home,-3.5,first-drive FG doesn't end it,False,0,7,3.0,0,True,win,1.0
+2018,REG,13,2018_13_CHI_NYG,CHI,NYG,away,3.5,first-drive FG doesn't end it,True,10,7,3.0,10,False,loss,0.0
+2018,REG,14,2018_14_BAL_KC,KC,BAL,home,6.5,first-drive FG doesn't end it,True,7,7,57.0,7,True,win,1.0
+2018,REG,14,2018_14_BAL_KC,BAL,KC,away,-6.5,first-drive FG doesn't end it,False,0,7,57.0,0,False,loss,0.0
+2018,REG,14,2018_14_PHI_DAL,DAL,PHI,home,3.5,first-drive FG doesn't end it,False,0,7,105.0,0,True,win,1.0
+2018,REG,14,2018_14_PHI_DAL,PHI,DAL,away,-3.5,first-drive FG doesn't end it,True,7,7,105.0,7,False,loss,0.0
+2018,REG,15,2018_15_SEA_SF,SF,SEA,home,-3.5,first-drive FG doesn't end it,False,0,3,327.0,0,False,win,1.0
+2018,REG,15,2018_15_SEA_SF,SEA,SF,away,3.5,first-drive FG doesn't end it,True,3,3,327.0,7,True,loss,0.0
+2018,REG,16,2018_16_GB_NYJ,NYJ,GB,home,-3.0,first-drive FG doesn't end it,True,3,3,21.0,3,False,loss,0.0
+2018,REG,16,2018_16_GB_NYJ,GB,NYJ,away,3.0,first-drive FG doesn't end it,False,0,3,21.0,15,True,win,1.0
+2018,POST,20,2018_20_LA_NO,NO,LA,home,3.0,first-drive FG doesn't end it,False,0,3,19.0,0,True,loss,0.0
+2018,POST,20,2018_20_LA_NO,LA,NO,away,-3.0,first-drive FG doesn't end it,True,3,3,19.0,3,False,win,1.0
+2018,POST,20,2018_20_NE_KC,KC,NE,home,3.0,first-drive FG doesn't end it,True,3,3,11.0,10,False,loss,0.0
+2018,POST,20,2018_20_NE_KC,NE,KC,away,-3.0,first-drive FG doesn't end it,False,0,3,11.0,4,True,win,1.0
+2019,REG,1,2019_01_DET_ARI,ARI,DET,home,-2.5,first-drive FG doesn't end it,True,18,8,47.0,18,True,tie,0.5
+2019,REG,1,2019_01_DET_ARI,DET,ARI,away,2.5,first-drive FG doesn't end it,False,0,8,47.0,0,False,tie,0.5
+2019,REG,1,2019_01_IND_LAC,LAC,IND,home,6.0,first-drive FG doesn't end it,False,0,8,48.0,0,True,win,1.0
+2019,REG,1,2019_01_IND_LAC,IND,LAC,away,-6.0,first-drive FG doesn't end it,True,15,8,48.0,8,False,loss,0.0
+2019,REG,5,2019_05_BAL_PIT,PIT,BAL,home,-3.5,first-drive FG doesn't end it,False,0,3,14.0,0,False,loss,0.0
+2019,REG,5,2019_05_BAL_PIT,BAL,PIT,away,3.5,first-drive FG doesn't end it,True,3,3,14.0,3,True,win,1.0
+2019,REG,9,2019_09_TB_SEA,SEA,TB,home,4.0,first-drive FG doesn't end it,False,0,7,48.0,3,True,win,1.0
+2019,REG,9,2019_09_TB_SEA,TB,SEA,away,-4.0,first-drive FG doesn't end it,True,7,7,48.0,7,False,loss,0.0
+2019,REG,10,2019_10_SEA_SF,SF,SEA,home,6.5,first-drive FG doesn't end it,True,3,3,6.0,11,False,loss,0.0
+2019,REG,10,2019_10_SEA_SF,SEA,SF,away,-6.5,first-drive FG doesn't end it,False,0,3,6.0,0,True,win,1.0
+2019,REG,14,2019_14_NYG_PHI,PHI,NYG,home,9.5,first-drive FG doesn't end it,True,14,7,116.0,7,True,win,1.0
+2019,REG,14,2019_14_NYG_PHI,NYG,PHI,away,-9.5,first-drive FG doesn't end it,False,0,7,116.0,0,False,loss,0.0
+2019,REG,16,2019_16_CIN_MIA,MIA,CIN,home,-1.5,first-drive FG doesn't end it,False,0,8,4.0,0,True,win,1.0
+2019,REG,16,2019_16_CIN_MIA,CIN,MIA,away,1.5,first-drive FG doesn't end it,True,23,8,4.0,23,False,loss,0.0
+2019,REG,16,2019_16_NYG_WAS,WAS,NYG,home,-1.0,first-drive FG doesn't end it,True,14,7,37.0,14,False,loss,0.0
+2019,REG,16,2019_16_NYG_WAS,NYG,WAS,away,1.0,first-drive FG doesn't end it,False,0,7,37.0,0,True,win,1.0
+2019,REG,17,2019_17_ATL_TB,TB,ATL,home,1.0,first-drive FG doesn't end it,False,0,3,3.0,0,True,loss,0.0
+2019,REG,17,2019_17_ATL_TB,ATL,TB,away,-1.0,first-drive FG doesn't end it,True,6,3,3.0,6,False,win,1.0
+2019,POST,18,2019_18_BUF_HOU,HOU,BUF,home,2.5,first-drive FG doesn't end it,False,0,3,10.0,8,True,win,1.0
+2019,POST,18,2019_18_BUF_HOU,BUF,HOU,away,-2.5,first-drive FG doesn't end it,True,3,3,10.0,3,False,loss,0.0
+2019,POST,18,2019_18_MIN_NO,NO,MIN,home,7.5,first-drive FG doesn't end it,True,10,3,7.0,10,False,loss,0.0
+2019,POST,18,2019_18_MIN_NO,MIN,NO,away,-7.5,first-drive FG doesn't end it,False,0,3,7.0,0,True,win,1.0
+2020,REG,2,2020_02_KC_LAC,LAC,KC,home,-8.5,first-drive FG doesn't end it,False,0,3,3.0,0,True,loss,0.0
+2020,REG,2,2020_02_KC_LAC,KC,LAC,away,8.5,first-drive FG doesn't end it,True,3,3,3.0,8,False,win,1.0
+2020,REG,3,2020_03_CIN_PHI,PHI,CIN,home,5.5,first-drive FG doesn't end it,True,7,7,30.0,7,False,tie,0.5
+2020,REG,3,2020_03_CIN_PHI,CIN,PHI,away,-5.5,first-drive FG doesn't end it,False,0,7,30.0,0,True,tie,0.5
+2020,REG,5,2020_05_LAC_NO,NO,LAC,home,7.0,first-drive FG doesn't end it,True,7,7,58.0,7,True,win,1.0
+2020,REG,5,2020_05_LAC_NO,LAC,NO,away,-7.0,first-drive FG doesn't end it,False,0,7,58.0,0,False,loss,0.0
+2020,REG,6,2020_06_HOU_TEN,TEN,HOU,home,4.0,first-drive FG doesn't end it,True,7,7,7.0,7,True,win,1.0
+2020,REG,6,2020_06_HOU_TEN,HOU,TEN,away,-4.0,first-drive FG doesn't end it,False,0,7,7.0,6,False,loss,0.0
+2020,REG,7,2020_07_SEA_ARI,ARI,SEA,home,-3.5,first-drive FG doesn't end it,True,10,3,2.0,10,False,win,1.0
+2020,REG,7,2020_07_SEA_ARI,SEA,ARI,away,3.5,first-drive FG doesn't end it,False,0,3,2.0,0,True,loss,0.0
+2020,REG,8,2020_08_NO_CHI,CHI,NO,home,-5.5,first-drive FG doesn't end it,True,10,3,18.0,10,False,loss,0.0
+2020,REG,8,2020_08_NO_CHI,NO,CHI,away,5.5,first-drive FG doesn't end it,False,0,3,18.0,0,True,win,1.0
+2020,REG,11,2020_11_GB_IND,IND,GB,home,1.5,first-drive FG doesn't end it,False,0,3,7.0,3,False,win,1.0
+2020,REG,11,2020_11_GB_IND,GB,IND,away,-1.5,first-drive FG doesn't end it,True,3,3,7.0,3,True,loss,0.0
+2020,REG,11,2020_11_TEN_BAL,BAL,TEN,home,6.0,first-drive FG doesn't end it,True,3,3,18.0,3,True,loss,0.0
+2020,REG,11,2020_11_TEN_BAL,TEN,BAL,away,-6.0,first-drive FG doesn't end it,False,0,3,18.0,8,False,win,1.0
+2020,REG,13,2020_13_JAX_MIN,MIN,JAX,home,10.5,first-drive FG doesn't end it,False,0,8,72.0,0,True,win,1.0
+2020,REG,13,2020_13_JAX_MIN,JAX,MIN,away,-10.5,first-drive FG doesn't end it,True,8,8,72.0,8,False,loss,0.0
+2020,REG,15,2020_15_LAC_LV,LV,LAC,home,3.5,first-drive FG doesn't end it,True,7,7,383.0,7,True,loss,0.0
+2020,REG,15,2020_15_LAC_LV,LAC,LV,away,-3.5,first-drive FG doesn't end it,False,0,7,383.0,0,False,win,1.0
+2021,REG,1,2021_01_BAL_LV,LV,BAL,home,-3.0,first-drive FG doesn't end it,True,3,3,7.0,7,True,win,1.0
+2021,REG,1,2021_01_BAL_LV,BAL,LV,away,3.0,first-drive FG doesn't end it,False,0,3,7.0,0,False,loss,0.0
+2021,REG,1,2021_01_MIN_CIN,CIN,MIN,home,-3.0,first-drive FG doesn't end it,False,0,3,3.0,0,True,win,1.0
+2021,REG,1,2021_01_MIN_CIN,MIN,CIN,away,3.0,first-drive FG doesn't end it,True,10,3,3.0,10,False,loss,0.0
+2021,REG,2,2021_02_TEN_SEA,SEA,TEN,home,6.5,first-drive FG doesn't end it,False,0,7,32.0,0,False,loss,0.0
+2021,REG,2,2021_02_TEN_SEA,TEN,SEA,away,-6.5,first-drive FG doesn't end it,True,14,7,32.0,14,True,win,1.0
+2021,REG,3,2021_03_MIA_LV,LV,MIA,home,4.0,first-drive FG doesn't end it,False,0,8,8.0,0,True,win,1.0
+2021,REG,3,2021_03_MIA_LV,MIA,LV,away,-4.0,first-drive FG doesn't end it,True,11,8,8.0,11,False,loss,0.0
+2021,REG,4,2021_04_NYG_NO,NO,NYG,home,7.5,first-drive FG doesn't end it,False,0,3,36.0,0,False,loss,0.0
+2021,REG,4,2021_04_NYG_NO,NYG,NO,away,-7.5,first-drive FG doesn't end it,True,11,3,36.0,11,True,win,1.0
+2021,REG,4,2021_04_TEN_NYJ,NYJ,TEN,home,-5.5,first-drive FG doesn't end it,False,0,7,19.0,7,True,win,1.0
+2021,REG,4,2021_04_TEN_NYJ,TEN,NYJ,away,5.5,first-drive FG doesn't end it,True,7,7,19.0,7,False,loss,0.0
+2021,REG,5,2021_05_GB_CIN,CIN,GB,home,-2.0,first-drive FG doesn't end it,True,8,8,212.0,8,True,loss,0.0
+2021,REG,5,2021_05_GB_CIN,GB,CIN,away,2.0,first-drive FG doesn't end it,False,0,8,212.0,0,False,win,1.0
+2021,REG,5,2021_05_IND_BAL,BAL,IND,home,7.5,first-drive FG doesn't end it,True,16,8,46.0,16,True,win,1.0
+2021,REG,5,2021_05_IND_BAL,IND,BAL,away,-7.5,first-drive FG doesn't end it,False,0,8,46.0,0,False,loss,0.0
+2021,REG,6,2021_06_DAL_NE,NE,DAL,home,-3.5,first-drive FG doesn't end it,False,0,3,24.0,6,True,loss,0.0
+2021,REG,6,2021_06_DAL_NE,DAL,NE,away,3.5,first-drive FG doesn't end it,True,3,3,24.0,3,False,win,1.0
+2021,REG,6,2021_06_MIN_CAR,CAR,MIN,home,-2.5,first-drive FG doesn't end it,True,11,8,46.0,11,False,loss,0.0
+2021,REG,6,2021_06_MIN_CAR,MIN,CAR,away,2.5,first-drive FG doesn't end it,False,0,8,46.0,0,True,win,1.0
+2021,REG,6,2021_06_SEA_PIT,PIT,SEA,home,5.5,first-drive FG doesn't end it,False,0,3,2.0,0,False,win,1.0
+2021,REG,6,2021_06_SEA_PIT,SEA,PIT,away,-5.5,first-drive FG doesn't end it,True,3,3,2.0,3,True,loss,0.0
+2021,REG,8,2021_08_TEN_IND,IND,TEN,home,3.0,first-drive FG doesn't end it,True,7,7,25.0,7,True,loss,0.0
+2021,REG,8,2021_08_TEN_IND,TEN,IND,away,-3.0,first-drive FG doesn't end it,False,0,7,25.0,3,False,win,1.0
+2021,REG,9,2021_09_MIN_BAL,BAL,MIN,home,7.5,first-drive FG doesn't end it,False,0,7,66.0,7,True,win,1.0
+2021,REG,9,2021_09_MIN_BAL,MIN,BAL,away,-7.5,first-drive FG doesn't end it,True,7,7,66.0,7,False,loss,0.0
+2021,REG,10,2021_10_DET_PIT,PIT,DET,home,9.0,first-drive FG doesn't end it,True,6,3,696.0,3,False,tie,0.5
+2021,REG,10,2021_10_DET_PIT,DET,PIT,away,-9.0,first-drive FG doesn't end it,False,0,3,696.0,0,True,tie,0.5
+2021,REG,12,2021_12_LV_DAL,DAL,LV,home,7.0,first-drive FG doesn't end it,True,3,3,24.0,8,True,loss,0.0
+2021,REG,12,2021_12_LV_DAL,LV,DAL,away,-7.0,first-drive FG doesn't end it,False,0,3,24.0,0,False,win,1.0
+2021,REG,14,2021_14_BUF_TB,TB,BUF,home,3.5,first-drive FG doesn't end it,False,0,3,25.0,0,False,win,1.0
+2021,REG,14,2021_14_BUF_TB,BUF,TB,away,-3.5,first-drive FG doesn't end it,True,17,3,25.0,17,True,loss,0.0
+2021,REG,14,2021_14_SF_CIN,CIN,SF,home,-2.5,first-drive FG doesn't end it,True,14,7,85.0,14,True,loss,0.0
+2021,REG,14,2021_14_SF_CIN,SF,CIN,away,2.5,first-drive FG doesn't end it,False,0,7,85.0,0,False,win,1.0
+2021,REG,15,2021_15_KC_LAC,LAC,KC,home,-3.0,first-drive FG doesn't end it,False,0,7,82.0,0,False,loss,0.0
+2021,REG,15,2021_15_KC_LAC,KC,LAC,away,3.0,first-drive FG doesn't end it,True,7,7,82.0,8,True,win,1.0
+2021,REG,18,2021_18_LAC_LV,LV,LAC,home,-3.5,first-drive FG doesn't end it,False,0,7,5.0,0,True,win,1.0
+2021,REG,18,2021_18_LAC_LV,LAC,LV,away,3.5,first-drive FG doesn't end it,True,15,7,5.0,15,False,loss,0.0
+2021,REG,18,2021_18_PIT_BAL,BAL,PIT,home,3.0,first-drive FG doesn't end it,True,3,3,77.0,3,True,loss,0.0
+2021,REG,18,2021_18_PIT_BAL,PIT,BAL,away,-3.0,first-drive FG doesn't end it,False,0,3,77.0,4,False,win,1.0
+2021,REG,18,2021_18_SF_LA,LA,SF,home,3.0,first-drive FG doesn't end it,False,0,7,31.0,0,False,loss,0.0
+2021,REG,18,2021_18_SF_LA,SF,LA,away,-3.0,first-drive FG doesn't end it,True,7,7,31.0,7,True,win,1.0
+2021,POST,20,2021_20_BUF_KC,KC,BUF,home,2.5,first-drive FG doesn't end it,True,3,3,3.0,3,True,win,1.0
+2021,POST,20,2021_20_BUF_KC,BUF,KC,away,-2.5,first-drive FG doesn't end it,False,0,3,3.0,5,False,loss,0.0
+2021,POST,21,2021_21_CIN_KC,KC,CIN,home,7.0,first-drive FG doesn't end it,True,3,3,3.0,3,True,loss,0.0
+2021,POST,21,2021_21_CIN_KC,CIN,KC,away,-7.0,first-drive FG doesn't end it,False,0,3,3.0,0,False,win,1.0
+2022,REG,1,2022_01_IND_HOU,HOU,IND,home,-7.0,first-drive FG doesn't end it,False,0,7,120.0,0,True,tie,0.5
+2022,REG,1,2022_01_IND_HOU,IND,HOU,away,7.0,first-drive FG doesn't end it,True,17,7,120.0,17,False,tie,0.5
+2022,REG,1,2022_01_PIT_CIN,CIN,PIT,home,7.5,first-drive FG doesn't end it,True,6,6,4.0,6,False,loss,0.0
+2022,REG,1,2022_01_PIT_CIN,PIT,CIN,away,-7.5,first-drive FG doesn't end it,False,0,6,4.0,0,True,win,1.0
+2022,REG,2,2022_02_ARI_LV,LV,ARI,home,5.5,first-drive FG doesn't end it,False,0,8,5.0,0,False,loss,0.0
+2022,REG,2,2022_02_ARI_LV,ARI,LV,away,-5.5,first-drive FG doesn't end it,True,16,8,5.0,16,True,win,1.0
+2022,REG,4,2022_04_NE_GB,GB,NE,home,10.0,first-drive FG doesn't end it,True,7,7,377.0,7,True,win,1.0
+2022,REG,4,2022_04_NE_GB,NE,GB,away,-10.0,first-drive FG doesn't end it,False,0,7,377.0,0,False,loss,0.0
+2022,REG,5,2022_05_IND_DEN,DEN,IND,home,3.5,first-drive FG doesn't end it,False,0,3,8.0,0,False,loss,0.0
+2022,REG,5,2022_05_IND_DEN,IND,DEN,away,-3.5,first-drive FG doesn't end it,True,3,3,8.0,3,True,win,1.0
+2022,REG,6,2022_06_DEN_LAC,LAC,DEN,home,3.5,first-drive FG doesn't end it,True,3,3,242.0,3,False,win,1.0
+2022,REG,6,2022_06_DEN_LAC,DEN,LAC,away,-3.5,first-drive FG doesn't end it,False,0,3,242.0,0,True,loss,0.0
+2022,REG,8,2022_08_CAR_ATL,ATL,CAR,home,4.5,first-drive FG doesn't end it,False,0,6,23.0,4,True,win,1.0
+2022,REG,8,2022_08_CAR_ATL,CAR,ATL,away,-4.5,first-drive FG doesn't end it,True,6,6,23.0,8,False,loss,0.0
+2022,REG,9,2022_09_TEN_KC,KC,TEN,home,14.0,first-drive FG doesn't end it,True,8,8,185.0,8,True,win,1.0
+2022,REG,9,2022_09_TEN_KC,TEN,KC,away,-14.0,first-drive FG doesn't end it,False,0,8,185.0,0,False,loss,0.0
+2022,REG,10,2022_10_DAL_GB,GB,DAL,home,-3.5,first-drive FG doesn't end it,True,14,7,153.0,14,False,win,1.0
+2022,REG,10,2022_10_DAL_GB,DAL,GB,away,3.5,first-drive FG doesn't end it,False,0,7,153.0,0,True,loss,0.0
+2022,REG,10,2022_10_MIN_BUF,BUF,MIN,home,6.5,first-drive FG doesn't end it,True,3,3,5.0,3,False,loss,0.0
+2022,REG,10,2022_10_MIN_BUF,MIN,BUF,away,-6.5,first-drive FG doesn't end it,False,0,3,5.0,10,True,win,1.0
+2022,REG,11,2022_11_LV_DEN,DEN,LV,home,2.5,first-drive FG doesn't end it,False,0,3,19.0,0,False,loss,0.0
+2022,REG,11,2022_11_LV_DEN,LV,DEN,away,-2.5,first-drive FG doesn't end it,True,3,3,19.0,3,True,win,1.0
+2022,REG,12,2022_12_LV_SEA,SEA,LV,home,4.0,first-drive FG doesn't end it,False,0,7,120.0,0,False,loss,0.0
+2022,REG,12,2022_12_LV_SEA,LV,SEA,away,-4.0,first-drive FG doesn't end it,True,7,7,120.0,7,True,win,1.0
+2022,REG,12,2022_12_TB_CLE,CLE,TB,home,-3.0,first-drive FG doesn't end it,True,7,7,37.0,7,False,win,1.0
+2022,REG,12,2022_12_TB_CLE,TB,CLE,away,3.0,first-drive FG doesn't end it,False,0,7,37.0,0,True,loss,0.0
+2022,REG,13,2022_13_WAS_NYG,NYG,WAS,home,-2.5,first-drive FG doesn't end it,False,0,7,113.0,0,True,tie,0.5
+2022,REG,13,2022_13_WAS_NYG,WAS,NYG,away,2.5,first-drive FG doesn't end it,True,7,7,113.0,7,False,tie,0.5
+2022,REG,15,2022_15_DAL_JAX,JAX,DAL,home,-4.0,first-drive FG doesn't end it,True,3,3,5.0,3,True,win,1.0
+2022,REG,15,2022_15_DAL_JAX,DAL,JAX,away,4.0,first-drive FG doesn't end it,False,0,3,5.0,4,False,loss,0.0
+2022,REG,15,2022_15_IND_MIN,MIN,IND,home,3.5,first-drive FG doesn't end it,True,29,8,148.0,22,True,win,1.0
+2022,REG,15,2022_15_IND_MIN,IND,MIN,away,-3.5,first-drive FG doesn't end it,False,0,8,148.0,0,False,loss,0.0
+2022,REG,15,2022_15_KC_HOU,HOU,KC,home,-14.5,first-drive FG doesn't end it,True,3,3,314.0,3,False,loss,0.0
+2022,REG,15,2022_15_KC_HOU,KC,HOU,away,14.5,first-drive FG doesn't end it,False,0,3,314.0,5,True,win,1.0
+2022,REG,16,2022_16_TB_ARI,ARI,TB,home,-7.5,first-drive FG doesn't end it,False,0,3,151.0,0,True,loss,0.0
+2022,REG,16,2022_16_TB_ARI,TB,ARI,away,7.5,first-drive FG doesn't end it,True,10,3,151.0,10,False,win,1.0
+2022,REG,17,2022_17_SF_LV,LV,SF,home,-10.0,first-drive FG doesn't end it,True,7,7,74.0,7,True,loss,0.0
+2022,REG,17,2022_17_SF_LV,SF,LV,away,10.0,first-drive FG doesn't end it,False,0,7,74.0,3,False,win,1.0
+2022,REG,18,2022_18_LA_SEA,SEA,LA,home,5.5,first-drive FG doesn't end it,True,3,3,143.0,3,True,win,1.0
+2022,REG,18,2022_18_LA_SEA,LA,SEA,away,-5.5,first-drive FG doesn't end it,False,0,3,143.0,0,False,loss,0.0
+2023,REG,1,2023_01_BUF_NYJ,NYJ,BUF,home,-2.5,first-drive FG doesn't end it,False,0,3,6.0,7,False,win,1.0
+2023,REG,1,2023_01_BUF_NYJ,BUF,NYJ,away,2.5,first-drive FG doesn't end it,True,3,3,6.0,3,True,loss,0.0
+2023,REG,2,2023_02_LAC_TEN,TEN,LAC,home,-2.5,first-drive FG doesn't end it,False,0,3,3.0,4,False,win,1.0
+2023,REG,2,2023_02_LAC_TEN,LAC,TEN,away,2.5,first-drive FG doesn't end it,True,3,3,3.0,3,True,loss,0.0
+2023,REG,2,2023_02_SEA_DET,DET,SEA,home,4.5,first-drive FG doesn't end it,True,10,3,3.0,10,False,loss,0.0
+2023,REG,2,2023_02_SEA_DET,SEA,DET,away,-4.5,first-drive FG doesn't end it,False,0,3,3.0,4,True,win,1.0
+2023,REG,3,2023_03_IND_BAL,BAL,IND,home,7.5,first-drive FG doesn't end it,False,0,3,62.0,2,False,loss,0.0
+2023,REG,3,2023_03_IND_BAL,IND,BAL,away,-7.5,first-drive FG doesn't end it,True,3,3,62.0,3,True,win,1.0
+2023,REG,4,2023_04_LA_IND,IND,LA,home,-1.0,first-drive FG doesn't end it,True,23,8,120.0,15,False,loss,0.0
+2023,REG,4,2023_04_LA_IND,LA,IND,away,1.0,first-drive FG doesn't end it,False,0,8,120.0,0,True,win,1.0
+2023,REG,4,2023_04_WAS_PHI,PHI,WAS,home,9.5,first-drive FG doesn't end it,False,0,7,2.0,0,False,win,1.0
+2023,REG,4,2023_04_WAS_PHI,WAS,PHI,away,-9.5,first-drive FG doesn't end it,True,7,7,2.0,7,True,loss,0.0
+2023,REG,8,2023_08_NYJ_NYG,NYG,NYJ,home,-3.0,first-drive FG doesn't end it,False,0,3,1.0,0,True,loss,0.0
+2023,REG,8,2023_08_NYJ_NYG,NYJ,NYG,away,3.0,first-drive FG doesn't end it,True,3,3,1.0,3,False,win,1.0
+2023,REG,12,2023_12_BUF_PHI,PHI,BUF,home,2.5,first-drive FG doesn't end it,True,3,3,25.0,10,False,win,1.0
+2023,REG,12,2023_12_BUF_PHI,BUF,PHI,away,-2.5,first-drive FG doesn't end it,False,0,3,25.0,4,True,loss,0.0
+2023,REG,13,2023_13_CIN_JAX,JAX,CIN,home,10.0,first-drive FG doesn't end it,True,3,3,30.0,3,True,loss,0.0
+2023,REG,13,2023_13_CIN_JAX,CIN,JAX,away,-10.0,first-drive FG doesn't end it,False,0,3,30.0,7,False,win,1.0
+2023,REG,13,2023_13_IND_TEN,TEN,IND,home,-1.5,first-drive FG doesn't end it,True,6,6,329.0,6,True,loss,0.0
+2023,REG,13,2023_13_IND_TEN,IND,TEN,away,1.5,first-drive FG doesn't end it,False,0,6,329.0,0,False,win,1.0
+2023,REG,14,2023_14_LA_BAL,BAL,LA,home,7.5,first-drive FG doesn't end it,False,0,3,11.0,5,True,win,1.0
+2023,REG,14,2023_14_LA_BAL,LA,BAL,away,-7.5,first-drive FG doesn't end it,True,3,3,11.0,3,False,loss,0.0
+2023,REG,15,2023_15_HOU_TEN,TEN,HOU,home,3.0,first-drive FG doesn't end it,False,0,7,188.0,0,True,loss,0.0
+2023,REG,15,2023_15_HOU_TEN,HOU,TEN,away,-3.0,first-drive FG doesn't end it,True,7,7,188.0,7,False,win,1.0
+2023,REG,15,2023_15_MIN_CIN,CIN,MIN,home,3.0,first-drive FG doesn't end it,True,7,7,48.0,14,True,win,1.0
+2023,REG,15,2023_15_MIN_CIN,MIN,CIN,away,-3.0,first-drive FG doesn't end it,False,0,7,48.0,0,False,loss,0.0
+2023,POST,22,2023_22_SF_KC,KC,SF,neutral,-1.5,both teams possess,True,3,3,6.0,3,False,win,1.0
+2023,POST,22,2023_22_SF_KC,SF,KC,neutral,1.5,both teams possess,False,0,3,6.0,3,True,loss,0.0
+2024,REG,1,2024_01_LA_DET,DET,LA,home,5.0,first-drive FG doesn't end it,True,3,3,20.0,3,True,win,1.0
+2024,REG,1,2024_01_LA_DET,LA,DET,away,-5.0,first-drive FG doesn't end it,False,0,3,20.0,7,False,loss,0.0
+2024,REG,2,2024_02_SEA_NE,NE,SEA,home,-3.5,first-drive FG doesn't end it,False,0,3,58.0,4,True,loss,0.0
+2024,REG,2,2024_02_SEA_NE,SEA,NE,away,3.5,first-drive FG doesn't end it,True,3,3,58.0,3,False,win,1.0
+2024,REG,5,2024_05_BAL_CIN,CIN,BAL,home,-2.5,first-drive FG doesn't end it,False,0,3,100.0,0,False,loss,0.0
+2024,REG,5,2024_05_BAL_CIN,BAL,CIN,away,2.5,first-drive FG doesn't end it,True,10,3,100.0,10,True,win,1.0
+2024,REG,5,2024_05_TB_ATL,ATL,TB,home,2.5,first-drive FG doesn't end it,True,3,3,1.0,7,True,win,1.0
+2024,REG,5,2024_05_TB_ATL,TB,ATL,away,-2.5,first-drive FG doesn't end it,False,0,3,1.0,0,False,loss,0.0
+2024,REG,9,2024_09_LA_SEA,SEA,LA,home,-1.5,first-drive FG doesn't end it,True,7,7,57.0,7,True,loss,0.0
+2024,REG,9,2024_09_LA_SEA,LA,SEA,away,1.5,first-drive FG doesn't end it,False,0,7,57.0,0,False,win,1.0
+2024,REG,9,2024_09_NE_TEN,TEN,NE,home,3.0,first-drive FG doesn't end it,False,0,7,4.0,0,True,win,1.0
+2024,REG,9,2024_09_NE_TEN,NE,TEN,away,-3.0,first-drive FG doesn't end it,True,7,7,4.0,7,False,loss,0.0
+2024,REG,9,2024_09_TB_KC,KC,TB,home,9.0,first-drive FG doesn't end it,False,0,7,30.0,7,True,win,1.0
+2024,REG,9,2024_09_TB_KC,TB,KC,away,-9.0,first-drive FG doesn't end it,True,7,7,30.0,7,False,loss,0.0
+2024,REG,10,2024_10_NYG_CAR,CAR,NYG,neutral,-6.5,first-drive FG doesn't end it,False,0,3,9.0,0,False,win,1.0
+2024,REG,10,2024_10_NYG_CAR,NYG,CAR,neutral,6.5,first-drive FG doesn't end it,True,10,3,9.0,10,True,loss,0.0
+2024,REG,12,2024_12_MIN_CHI,CHI,MIN,home,-3.0,first-drive FG doesn't end it,True,11,3,3.0,14,True,loss,0.0
+2024,REG,12,2024_12_MIN_CHI,MIN,CHI,away,3.0,first-drive FG doesn't end it,False,0,3,3.0,0,False,win,1.0
+2024,REG,13,2024_13_TB_CAR,CAR,TB,home,-6.5,first-drive FG doesn't end it,False,0,3,3.0,4,False,loss,0.0
+2024,REG,13,2024_13_TB_CAR,TB,CAR,away,6.5,first-drive FG doesn't end it,True,3,3,3.0,6,True,win,1.0
+2024,REG,14,2024_14_NYJ_MIA,MIA,NYJ,home,6.5,first-drive FG doesn't end it,True,3,3,12.0,8,True,win,1.0
+2024,REG,14,2024_14_NYJ_MIA,NYJ,MIA,away,-6.5,first-drive FG doesn't end it,False,0,3,12.0,0,False,loss,0.0
+2024,REG,16,2024_16_ARI_CAR,CAR,ARI,home,-5.5,first-drive FG doesn't end it,False,0,3,2.0,0,True,win,1.0
+2024,REG,16,2024_16_ARI_CAR,ARI,CAR,away,5.5,first-drive FG doesn't end it,True,10,3,2.0,10,False,loss,0.0
+2024,REG,17,2024_17_ATL_WAS,WAS,ATL,home,3.5,first-drive FG doesn't end it,False,0,7,83.0,3,True,win,1.0
+2024,REG,17,2024_17_ATL_WAS,ATL,WAS,away,-3.5,first-drive FG doesn't end it,True,7,7,83.0,7,False,loss,0.0
+2024,REG,17,2024_17_DEN_CIN,CIN,DEN,home,3.5,first-drive FG doesn't end it,False,0,7,14.0,0,True,win,1.0
+2024,REG,17,2024_17_DEN_CIN,DEN,CIN,away,-3.5,first-drive FG doesn't end it,True,7,7,14.0,7,False,loss,0.0
+2024,REG,18,2024_18_CAR_ATL,ATL,CAR,home,7.5,first-drive FG doesn't end it,True,7,7,52.0,7,False,loss,0.0
+2024,REG,18,2024_18_CAR_ATL,CAR,ATL,away,-7.5,first-drive FG doesn't end it,False,0,7,52.0,0,True,win,1.0
+2024,REG,18,2024_18_JAX_IND,IND,JAX,home,3.5,first-drive FG doesn't end it,False,0,3,109.0,0,True,win,1.0
+2024,REG,18,2024_18_JAX_IND,JAX,IND,away,-3.5,first-drive FG doesn't end it,True,3,3,109.0,7,False,loss,0.0
+2025,REG,2,2025_02_NYG_DAL,DAL,NYG,home,4.5,both teams possess,True,3,3,5.0,3,True,win,1.0
+2025,REG,2,2025_02_NYG_DAL,NYG,DAL,away,-4.5,both teams possess,False,0,3,5.0,4,False,loss,0.0
+2025,REG,4,2025_04_GB_DAL,DAL,GB,home,-7.0,both teams possess,False,0,3,4.0,4,True,tie,0.5
+2025,REG,4,2025_04_GB_DAL,GB,DAL,away,7.0,both teams possess,True,3,3,4.0,3,False,tie,0.5
+2025,REG,5,2025_05_SF_LA,LA,SF,home,8.5,both teams possess,True,3,3,6.0,6,False,loss,0.0
+2025,REG,5,2025_05_SF_LA,SF,LA,away,-8.5,both teams possess,False,0,3,6.0,0,True,win,1.0
+2025,REG,9,2025_09_JAX_LV,LV,JAX,home,-2.5,both teams possess,False,0,3,20.0,4,False,loss,0.0
+2025,REG,9,2025_09_JAX_LV,JAX,LV,away,2.5,both teams possess,True,3,3,20.0,3,True,win,1.0
+2025,REG,10,2025_10_ATL_IND,IND,ATL,neutral,6.5,both teams possess,True,3,3,29.0,4,False,win,1.0
+2025,REG,10,2025_10_ATL_IND,ATL,IND,neutral,-6.5,both teams possess,False,0,3,29.0,5,True,loss,0.0
+2025,REG,11,2025_11_CAR_ATL,ATL,CAR,home,4.5,both teams possess,True,3,3,21.0,3,True,loss,0.0
+2025,REG,11,2025_11_CAR_ATL,CAR,ATL,away,-4.5,both teams possess,False,0,3,21.0,5,False,win,1.0
+2025,REG,11,2025_11_WAS_MIA,MIA,WAS,neutral,2.5,both teams possess,True,7,7,758.0,7,False,win,1.0
+2025,REG,11,2025_11_WAS_MIA,WAS,MIA,neutral,-2.5,both teams possess,False,0,7,758.0,0,True,loss,0.0
+2025,REG,12,2025_12_IND_KC,KC,IND,home,3.5,both teams possess,True,11,3,3.0,11,False,win,1.0
+2025,REG,12,2025_12_IND_KC,IND,KC,away,-3.5,both teams possess,False,0,3,3.0,0,True,loss,0.0
+2025,REG,12,2025_12_JAX_ARI,ARI,JAX,home,-2.5,both teams possess,True,3,3,6.0,3,False,loss,0.0
+2025,REG,12,2025_12_JAX_ARI,JAX,ARI,away,2.5,both teams possess,False,0,3,6.0,4,True,win,1.0
+2025,REG,12,2025_12_NYG_DET,DET,NYG,home,14.0,both teams possess,True,10,3,33.0,10,True,win,1.0
+2025,REG,12,2025_12_NYG_DET,NYG,DET,away,-14.0,both teams possess,False,0,3,33.0,0,False,loss,0.0
+2025,REG,13,2025_13_DEN_WAS,WAS,DEN,home,-6.5,both teams possess,True,6,3,4.0,6,False,loss,0.0
+2025,REG,13,2025_13_DEN_WAS,DEN,WAS,away,6.5,both teams possess,False,0,3,4.0,0,True,win,1.0
+2025,REG,14,2025_14_PHI_LAC,LAC,PHI,home,-1.5,both teams possess,True,3,3,12.0,3,True,win,1.0
+2025,REG,14,2025_14_PHI_LAC,PHI,LAC,away,1.5,both teams possess,False,0,3,12.0,4,False,loss,0.0
+2025,REG,16,2025_16_GB_CHI,CHI,GB,home,1.5,both teams possess,True,10,7,28.0,10,False,win,1.0
+2025,REG,16,2025_16_GB_CHI,GB,CHI,away,-1.5,both teams possess,False,0,7,28.0,0,True,loss,0.0
+2025,REG,16,2025_16_LA_SEA,SEA,LA,home,1.5,both teams possess,True,16,8,390.0,16,False,win,1.0
+2025,REG,16,2025_16_LA_SEA,LA,SEA,away,-1.5,both teams possess,False,0,8,390.0,0,True,loss,0.0
+2025,POST,20,2025_20_BUF_DEN,DEN,BUF,home,1.5,both teams possess,False,0,3,10.0,4,True,win,1.0
+2025,POST,20,2025_20_BUF_DEN,BUF,DEN,away,-1.5,both teams possess,True,3,3,10.0,6,False,loss,0.0
+2025,POST,20,2025_20_LA_CHI,CHI,LA,home,-3.5,both teams possess,True,7,7,27.0,7,False,loss,0.0
+2025,POST,20,2025_20_LA_CHI,LA,CHI,away,3.5,both teams possess,False,0,7,27.0,0,True,win,1.0
+2026,REG,1,2026_01_NO_DET,DET,NO,home,7.0,both teams possess,False,0,7,73.0,0,True,win,1.0
+2026,REG,1,2026_01_NO_DET,NO,DET,away,-7.0,both teams possess,True,7,7,73.0,7,False,loss,0.0
+2026,REG,2,2026_02_GB_NYJ,NYJ,GB,home,-3.5,both teams possess,False,0,3,183.0,0,True,loss,0.0
+2026,REG,2,2026_02_GB_NYJ,GB,NYJ,away,3.5,both teams possess,True,10,3,183.0,10,False,win,1.0
+2026,REG,2,2026_02_IND_KC,KC,IND,home,6.0,both teams possess,False,0,7,341.0,0,True,win,1.0
+2026,REG,2,2026_02_IND_KC,IND,KC,away,-6.0,both teams possess,True,7,7,341.0,7,False,loss,0.0
+2026,REG,5,2026_05_BAL_ATL,ATL,BAL,home,3.5,both teams possess,False,0,8,44.0,0,False,loss,0.0
+2026,REG,5,2026_05_BAL_ATL,BAL,ATL,away,-3.5,both teams possess,True,8,8,44.0,8,True,win,1.0
+2026,REG,5,2026_05_BUF_LA,LA,BUF,home,3.5,both teams possess,True,7,7,8.0,7,False,loss,0.0
+2026,REG,5,2026_05_BUF_LA,BUF,LA,away,-3.5,both teams possess,False,0,7,8.0,1,True,win,1.0
+2026,REG,5,2026_05_NYG_WAS,WAS,NYG,home,3.5,both teams possess,False,0,7,108.0,0,False,tie,0.5
+2026,REG,5,2026_05_NYG_WAS,NYG,WAS,away,-3.5,both teams possess,True,14,7,108.0,14,True,tie,0.5
+2026,REG,6,2026_06_PIT_TB,TB,PIT,home,-2.5,both teams possess,True,3,3,13.0,3,False,loss,0.0
+2026,REG,6,2026_06_PIT_TB,PIT,TB,away,2.5,both teams possess,False,0,3,13.0,13,True,win,1.0
+2026,REG,6,2026_06_SEA_DEN,DEN,SEA,home,-2.5,both teams possess,False,0,3,7.0,0,False,win,1.0
+2026,REG,6,2026_06_SEA_DEN,SEA,DEN,away,2.5,both teams possess,True,11,3,7.0,11,True,loss,0.0
+2026,REG,7,2026_07_NYG_HOU,HOU,NYG,home,10.0,both teams possess,True,7,7,57.0,7,True,loss,0.0
+2026,REG,7,2026_07_NYG_HOU,NYG,HOU,away,-10.0,both teams possess,False,0,7,57.0,0,False,win,1.0
+2026,REG,8,2026_08_ARI_DAL,DAL,ARI,home,7.0,both teams possess,False,0,6,10.0,0,False,loss,0.0
+2026,REG,8,2026_08_ARI_DAL,ARI,DAL,away,-7.0,both teams possess,True,6,6,10.0,14,True,win,1.0
+2026,REG,8,2026_08_TEN_CIN,CIN,TEN,home,13.5,both teams possess,True,7,7,80.0,7,True,win,1.0
+2026,REG,8,2026_08_TEN_CIN,TEN,CIN,away,-13.5,both teams possess,False,0,7,80.0,2,False,loss,0.0
+2026,REG,9,2026_09_CLE_NO,NO,CLE,home,4.5,both teams possess,False,0,3,12.0,4,True,win,1.0
+2026,REG,9,2026_09_CLE_NO,CLE,NO,away,-4.5,both teams possess,True,3,3,12.0,3,False,loss,0.0

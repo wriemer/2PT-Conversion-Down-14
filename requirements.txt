@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+requests
+jinja2
+jupyter
+ipykernel
